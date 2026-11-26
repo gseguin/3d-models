@@ -39,8 +39,11 @@
 // 2015:    https://www.frugalhotspot.com/2015/01/snapware-34-piece-plastic-food-keeper-set/
 // 2014:    https://www.frugalhotspot.com/2014/12/snapware-38-piece-plastic-food-storage-set/
 
+// Pack options are quoted: unquoted, the Customizer parses the item numbers as
+// floats and shows and stores "1.29804e+06", which matches no preset.
+
 /* [Configuration and output] */
-Pack = "Plastic 38 current 1298037"; // [Plastic 38 current 1298037,Plastic 38 2016-17 1044330,Plastic 34 2015 940442,Plastic 38 2014 819340 reported,Custom]
+Pack = "Plastic 38 current 1298037"; // ["Plastic 38 current 1298037","Plastic 38 2016-17 1044330","Plastic 34 2015 940442","Plastic 38 2014 819340 reported","Custom"]
 Set_quantity = 1; // [1:1:4]
 Selection = "All sizes"; // [All sizes,Small round,Medium round,Large round,Extra large round,Small rectangle,Medium rectangle,Large rectangle,Small square,Medium square,Large square]
 // Print = print orientation; Installed preview = as mounted, with ghost lids.
