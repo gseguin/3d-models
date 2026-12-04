@@ -170,4 +170,42 @@ assert(dv_depth + dv_clear - base_gap <= _base_d - 2, "T FAIL: socket breaks thr
 assert(dv_len >= 2*Pod_wall_gap + 3, "T FAIL: the box's side play could slide the spring part off");
 assert(base_w + 1 > dv_len, "T FAIL: front-wall slots cut the tongue");
 
+// --- Test U: the spool saddle holds every spool without breaking ---
+// Every spool in the range bends the leaf (preload left with the smallest,
+// widest one), the stress stays under 20 MPa in PETG, it still presses at
+// least 1 N, the rims land on the ramps, the teeth sit ahead of every spool's
+// top, the leaf clears the spool everywhere but the teeth, the clips fit in
+// the box and clear the plug, the T-heads pass the slots only turned, and
+// the slots and pads cover the -X tip's slide from where the clips bond.
+_u_cases = [for (r = [r_min, r_max]) for (w = [Spool_min_width, Spool_max_width]) [r, w]];
+_u_flex  = [for (c = _u_cases) saddle_flex(c[0], c[1])];
+_u_clear = min([for (c = _u_cases) let(f = saddle_flex(c[0], c[1]), xc = spool_top_x(c[0]))
+                for (i = [0:120]) let(x = sad_xa + sad_L*i/120)
+                    if (abs(x - sad_x0) > sad_fl/2 && abs(x - xc) < c[0])
+                        (Box_inner_height - (c[0] + sqrt(c[0]*c[0] - pow(x - xc, 2)))) - (sad_depth(x, f) + sad_t/2)]);
+// The leaf's ends tilt down toward the middle (never up into the bearing faces).
+_u_tilt  = min([for (f = _u_flex) for (x = [sad_xa + 0.5, sad_xb - 0.5]) let(d = sad_depth(x, f) - sad_e) d]);
+echo(str("U: saddle flex ", min(_u_flex), "..", max(_u_flex), " mm, push ", saddle_force(min(_u_flex)), "..",
+         saddle_force(max(_u_flex)), " N, peak stress ", saddle_stress(max(_u_flex)), " MPa; leaf clears the spool by ",
+         _u_clear, " mm; teeth ", min([rim_dx(r_min), rim_dx(r_max)]), " mm before the top; -X tip slides ",
+         sad_slide, " mm; posts ", clip_post, " mm, stems ", sad_junction - clip_post, " mm"));
+assert(min(_u_flex) >= Saddle_preload - 1e-6, "U FAIL: a spool leaves the saddle slack");
+assert(saddle_stress(max(_u_flex)) <= 20, "U FAIL: saddle leaf overstressed");
+assert(saddle_force(min(_u_flex)) >= 1, "U FAIL: saddle presses under 1 N");
+assert(sad_t >= 2*nozzle - 1e-6 && abs(sad_t/nozzle - round(sad_t/nozzle)) < 1e-6, "U FAIL: leaf isn't a nozzle multiple");
+assert(sad_yin < Spool_min_width/2 && Spool_max_width/2 <= sad_w/2 - 2, "U FAIL: rims miss the ramps");
+assert(sad_foot_h - sad_t/2 >= sad_k*(Spool_max_width/2 - sad_yin) + 1, "U FAIL: the widest spool's rims ride up into the leaf");
+assert(min([rim_dx(r_min), rim_dx(r_max)]) >= 10, "U FAIL: the teeth aren't ahead of the spool's top");
+assert(_u_clear >= 1, "U FAIL: the leaf touches the spool");
+assert(_u_tilt >= -1e-6, "U FAIL: a leaf end tilts up into its bearing face");
+assert(clip_xs(0)[0] - clip_d >= -Box_inner_length/2 + 1, "U FAIL: the -X clip hits the end wall");
+assert(clip_xs(0)[1] + clip_d <= opening_x - Plug_diameter/2 - 2, "U FAIL: the +X clip hits the plug");
+// Installed with the stems at their slots' tip ends, the -X stem stays in
+// its slot through the whole slide, and the -X pad stays under the tip.
+assert(stem_in + sad_slide + stem[0]/2 + 0.3 <= 2.5 + slot_l, "U FAIL: the -X slot is shorter than the tip's slide");
+assert(clip_d >= stem_in + sad_slide + 1, "U FAIL: the -X tip slides off its pad");
+assert(sad_slots[0][0] >= sad_xa + 1 && sad_slots[1][0] + sad_slots[1][1] <= sad_xb - 1, "U FAIL: a slot cuts the leaf's tip");
+assert(norm(stem) < slot_w && slot_w < head_l - 2 && slot_l >= head_l + 1, "U FAIL: T-heads don't lock or don't pass turned");
+assert(clip_post >= sad_tape + clip_p + 5, "U FAIL: no room for the clip posts");
+
 cube(0.1); // non-empty output so the STL export succeeds

@@ -20,6 +20,10 @@
 //     blind end stops it; in the box, the side walls keep it there. A shoe on a
 //     parallelogram spring presses a 45-degree nose on the spool's flange
 //     rims, holding any 196-205 mm spool against the near end wall.
+//   - SPOOL SADDLE: a leaf spring hung under the box lid by two taped clips
+//     (SADDLE CLIPS, the same part twice). Closing the lid presses its teeth
+//     on the spool's rims: the spool can't lift, and the teeth's ramps
+//     hold it where it is along its axis.
 //   - SLIDING LID: the port's lid, with vents and a finger grip.
 //
 // NOT PRINT-VALIDATED. The plug diameter (56.5 mm) comes from a published PRAKI
@@ -34,15 +38,22 @@
 //   - Pod spring: printed UPRIGHT, as installed, moved to start at X = 0.
 //     Both are modelled with their side profile in XY and width along Z
 //     (see pod_upright()); the preview assembles them.
+//   - Spool saddle: printed ON ITS SIDE (its width up), so the leaf bends
+//     along the layers. Saddle clips: printed pad-down.
 //   - Sliding lid: printed flat, grip up.
 //
-// Print settings (0.4 mm nozzle; ~30 g in all). Material: PETG for the pod
-// (its spring stays flexed; PLA creeps and softens near 55 C) and the plug
-// (press fit; PLA can crack). PLA or PETG for the lid.
+// Print settings (0.4 mm nozzle; ~57 g in all, ~27 g of it the saddle).
+// Material: PETG for the pod and the saddle (their springs stay flexed; PLA
+// creeps and softens near 55 C) and the plug (press fit; PLA can crack). PLA
+// or PETG for the lid and the saddle clips.
 //   - Orientations as exported. Layer height 0.2 mm. Walls: 3 perimeters
 //     (= 1.2 mm Wall); the pod's 1.6 mm spring beams print as 4 lines, so
 //     check that the slicer fills them solid. Infill 15 %.
-//   - Supports: NONE, brim: none. Plug: the seat plate is on the bed.
+//   - Supports: NONE. Brim: only the saddle (5 mm): it stands 82 mm tall on
+//     a 1.2 mm edge; slow its outer walls in the upper half. Its two slots'
+//     tops are 14 mm bridges; its teeth's inner faces are 45 degrees. The
+//     clips' flanges and T-heads widen at 45 degrees.
+//     Plug: the seat plate is on the bed.
 //     Chamber: rails, stop and top vents on the bed; its floor bridges ~29 mm
 //     at the end; the wall over the lid's entry bridges 17 mm between the
 //     rails; the floor chamfer prints as a 45-degree slope. Spring: beams,
@@ -59,7 +70,7 @@
 
 /* [Output] */
 // Hygrometer plug, desiccant pod, sliding lid for its fill port, a 4 mm press-fit test ring, or an installed preview.
-Output = "Hygrometer plug"; // [Hygrometer plug,Desiccant pod,Pod spring,Sliding lid,Fit ring,Preview]
+Output = "Hygrometer plug"; // [Hygrometer plug,Desiccant pod,Pod spring,Spool saddle,Saddle clips,Sliding lid,Fit ring,Preview]
 
 /* [Lid opening] */
 // Outer diameter of the plug: a press fit in the lid's round opening. 56.5 is reported snug in PETG.
@@ -98,6 +109,8 @@ Box_inner_width = 86; // [60:0.5:120]
 Box_corner_radius = 12; // [0:0.5:30]
 // Radius of the inside edge between floor and end wall.
 Box_floor_radius = 6; // [0:0.5:20]
+// Inside height, floor to the underside of the closed lid (sets the saddle).
+Box_inner_height = 230; // [180:0.5:280]
 /* [Spool shim] */
 // Smallest spool the pod must hold still. Most 1 kg spools, plastic or cardboard, measure 197-205 mm.
 Spool_min_diameter = 196; // [150:1:260]
@@ -105,10 +118,24 @@ Spool_min_diameter = 196; // [150:1:260]
 Spool_max_diameter = 205; // [150:1:260]
 // Spool drawn in the Preview (between the two above).
 Spool_diameter = 200; // [150:1:260]
+// Narrowest spool, outside the flanges (its rims must land on the saddle's ramps).
+Spool_min_width = 60; // [40:0.5:80]
+// Widest spool, outside the flanges.
+Spool_max_width = 70; // [40:0.5:80]
+// Spool width drawn in the Preview.
+Spool_width = 65; // [40:0.5:80]
 // Spring flex left with the smallest spool, so it still presses.
 Spring_preload = 1.5; // [0.5:0.5:5]
 // Spring beam thickness (4 perimeters). Thicker is stiffer but more stressed.
 Spring_thickness = 1.6; // [0.8:0.4:2.4]
+
+/* [Spool saddle - hold-down under the lid] */
+// Leaf thickness (3 perimeters). Thicker is stiffer but more stressed.
+Saddle_thickness = 1.2; // [0.8:0.4:2]
+// Leaf flex left with the smallest, widest spool, so it still presses.
+Saddle_preload = 2; // [0.5:0.5:5]
+// Slope of the teeth's ramps that hold the spool's rims in place along its axis.
+Saddle_ramp_angle = 25; // [15:1:35]
 
 /* [Desiccant pod] */
 // Target desiccant volume (silica gel is ~0.7 g/mL). The shim may set a taller pod.
@@ -619,9 +646,190 @@ module sliding_lid() {
 // ----------------------------------------------------------------------------
 // Preview: box (ghost), lid opening, plug, spool, pod
 // ----------------------------------------------------------------------------
+// ----------------------------------------------------------------------------
+// Spool saddle: the hold-down under the box lid
+// ----------------------------------------------------------------------------
+// Box frame: X along the length (the spool against the +X end wall, the pod
+// at -X), Y across (0 to sad_w here), depth measured down from the lid's
+// underside. The saddle is a leaf along X, as wide as the box, hung from the
+// lid by two taped clips. Each clip is a pad (taped to the lid), a short post
+// down to a bearing face, and a stem with a T-head through a slot near the
+// leaf's end. With the lid closed, the leaf's tips press up on the bearing
+// faces (so the spring force goes into the lid in compression, not into the
+// tape) and two teeth under the leaf's middle press down on the spool's rims:
+// a simply supported beam under a point load. With the lid open, the leaf
+// hangs on the T-heads. The posts let the leaf be nearly straight at full
+// flex: a deeply bowed leaf would spread its tips ~13 mm as it flattens.
+//   - The teeth sit midway between the tips, where the leaf is lowest. That
+//     is ahead (-X) of every spool's top, so the rims' slope also pushes the
+//     spool into the near end wall; the +X clip's stem, at its slot's end,
+//     holds the leaf against the reaction. As the leaf flattens, it keeps
+//     its length, so its -X tip slides out along its pad (sad_slide).
+//   - Foolproof install: the leaf is symmetric end to end (the teeth's
+//     undersides are ridges, not one-way tilts) and the two clips are the
+//     same part, pad centred on the stem. Slide each clip to the tip end of
+//     its slot, tape it, set the leaf on the spool and close the lid: the
+//     pads touch the lid, and bond, before the leaf bends, so each stem is
+//     at its slot's tip end with the leaf unflexed. Each slot is long enough
+//     for the full slide from there.
+//   - Each tooth's underside rises toward the side wall (the ramps):
+//     whichever rim is nearer the middle takes the load and is pushed back
+//     out, so the spool stays where it is along its axis: moving it means
+//     lifting the leaf. (Its sideways push, ~0.47 x the press, is about the
+//     floor's friction, so it won't drag an off-centre spool to the middle;
+//     set the spool roughly centred.) Nothing joins the teeth
+//     but the leaf.
+// The leaf bends in its own plane, along the layers: it prints on its side.
+opening_x  = Box_inner_length/2 - 43.5;            // lid opening centre, from published models
+sad_w      = Box_inner_width - 4;                  // 2 mm from each side wall
+sad_c      = sad_w / 2;
+sad_t      = Saddle_thickness;
+sad_k      = tan(Saddle_ramp_angle);
+sad_fl     = 8;                                    // tooth length along X
+sad_tape   = 0.2;                                  // tape under a clip pad (3M 300LSE is ~0.17 mm)
+clip_p     = 2;                                    // clip pad thickness
+clip_w     = 16;                                   // clip pad width (Y)
+stem       = [2.4, 4];                             // clip stem section (X, Y)
+head_l     = 12;                                   // T-head length across the slot (Y)
+slot_w     = 5;                                    // leaf slot width: passes the stem, not the head
+function spool_top_x(r) = Box_inner_length/2 - r;
+sad_xa     = -Box_inner_length/2 + 12;             // -X tip
+sad_xb     = opening_x - Plug_diameter/2 - 15;     // +X tip; its clip's pad stops short of the plug
+sad_x0     = (sad_xa + sad_xb) / 2;                // the teeth
+sad_a      = sad_x0 - sad_xa;
+sad_b      = sad_xb - sad_x0;
+sad_L      = sad_xb - sad_xa;
+function rim_dx(r) = spool_top_x(r) - sad_x0;      // teeth ahead of the spool's top
+// Depth of a spool's rim top under the lid at the teeth, and its slope there.
+function rim_depth(r) = Box_inner_height - (r + sqrt(r*r - pow(rim_dx(r), 2)));
+function rim_slope(r) = rim_dx(r) / sqrt(r*r - pow(rim_dx(r), 2));
+sad_slope  = (rim_slope(r_min) + rim_slope(r_max)) / 2;   // the teeth's undersides match it
+sad_yin    = Spool_min_width/2 - 1;                // the ramps start here (from the centre)
+// Depth of the teeth's lowest line when a spool (r, w) is in: its rims, at
+// w/2, touch the ramps.
+function foot_depth(r, w) = rim_depth(r) + sad_k*(w/2 - sad_yin);
+// Leaf centre to the teeth's lowest line. The teeth hang 8 mm below the
+// leaf past what the widest spool's ramps need: between the teeth and the
+// spool's top the rims rise faster than the near-straight leaf does.
+sad_foot_h = sad_k*(Spool_max_width/2 - sad_yin) + sad_t/2 + 8;
+sad_free   = foot_depth(r_min, Spool_max_width) + Saddle_preload;     // free depth of that line
+function saddle_flex(r, w) = sad_free - foot_depth(r, w);
+sad_travel = saddle_flex(r_max, Spool_min_width);
+sad_lo     = 3;                                    // leaf sag left at full flex
+sad_amp0   = sad_travel + sad_lo;                  // free sag
+sad_e      = sad_free - sad_foot_h - sad_amp0;     // leaf centre depth at its tips (on the posts)
+clip_post  = sad_e - sad_t/2;                      // depth of the posts' bearing faces
+// Leaf centreline. Loading by flex subtracts flex times the point-load curve
+// sad_f, so the stress is beam theory's: sigma = 3 E t flex / (2 a b). The
+// rest of the free shape (sad_s) is chosen so the leaf's ends lie level at
+// full flex and tilt down toward the middle below it: the tips, not the
+// pads' inner edges, always carry the load.
+function sad_f(x) = x <= sad_x0
+    ? let(s = x - sad_xa) s*(sad_L*sad_L - sad_b*sad_b - s*s) / (sad_a*(sad_L*sad_L - sad_b*sad_b - sad_a*sad_a))
+    : let(s = sad_xb - x) s*(sad_L*sad_L - sad_a*sad_a - s*s) / (sad_b*(sad_L*sad_L - sad_a*sad_a - sad_b*sad_b));
+function sad_s(x) = pow(sin(180 * (x - sad_xa) / sad_L), 2);
+function sad_depth(x, flex) = sad_e + (sad_amp0 - sad_travel)*sad_s(x) + (sad_travel - flex)*sad_f(x);
+// The teeth sit midway, so the leaf is symmetric and either end can face the pod.
+function saddle_stress(flex) = 3 * Spring_E * sad_t * flex / (2 * sad_a * sad_b);
+function saddle_force(flex) = 3 * Spring_E * (sad_w * pow(sad_t, 3) / 12) * sad_L * flex / pow(sad_a * sad_b, 2);
+// Arc length of the drawn centreline. The real leaf keeps its length, so as
+// it flattens its tips spread: the -X tip slides out by the difference.
+function sum(v, i = 0) = i >= len(v) ? 0 : v[i] + sum(v, i + 1);
+function sad_arc(flex) = let(n = 64, p = [for (i = [0:n]) let(x = sad_xa + sad_L*i/n) [x, sad_depth(x, flex)]])
+    sum([for (i = [0:n-1]) norm(p[i+1] - p[i])]);
+// The clips bond with the leaf unflexed; from there the -X tip slides out
+// by up to sad_slide.
+function sad_slide_at(flex) = sad_arc(0) - sad_arc(flex);
+sad_slide  = sad_slide_at(sad_travel);
+// Slots (the same at both ends): from 2.5 mm in from the tip, long enough to
+// pass a T-head turned 90 degrees and for the full slide. Stems start at the
+// tip end of their slots.
+slot_l     = max(head_l + 1.8, sad_slide + stem[0] + 1.2);
+stem_in    = 2.5 + 0.3 + stem[0]/2;                    // tip to stem centre, as installed
+sad_slots  = [[sad_xa + 2.5, slot_l], [sad_xb - 2.5 - slot_l, slot_l]];
+// The T-head hangs this deep, just under the leaf at every installed flex.
+sad_junction = max([for (f = [0, saddle_flex(r_min, Spool_max_width), sad_travel]) for (sl = sad_slots)
+                    for (i = [0:10]) let(x = sl[0] + sl[1]*i/10) sad_depth(x, f) + sad_t/2]) + 0.6;
+// Clip pad: centred on the stem, reaching past the tip by its slide + 3 mm
+// either way, so the clip has no front or back.
+clip_d     = stem_in + sad_slide + 3;
+// Where the clips sit, in the box frame: the +X stem at its slot's tip end;
+// the -X stem where it bonded, which the leaf as drawn (tips at sad_xa,
+// sad_xb) has moved past by the slide.
+function clip_xs(flex) = [sad_xa + stem_in + sad_slide_at(flex), sad_xb - stem_in];
+
+// A chain of hulled circles through pts, d thick.
+module polyline(pts, d) {
+    for (i = [0 : len(pts) - 2])
+        hull() { translate(pts[i]) circle(d = d, $fn = 16); translate(pts[i+1]) circle(d = d, $fn = 16); }
+}
+// Leaf side profile (X by Z, Z = -depth).
+module leaf_profile(flex) {
+    n = 24;
+    xs = concat([for (i = [0:n]) sad_xa + sad_a*i/n], [for (i = [1:n]) sad_x0 + sad_b*i/n]);
+    polyline([for (x = xs) [x, -sad_depth(x, flex)]], sad_t / cos(180/16));
+}
+// The two teeth, end view (Y by Z): each from its ramp up to well above the
+// leaf, its inner face at 45 degrees so it prints out from the leaf.
+module teeth_profile(flex, hi) {
+    bot  = sad_free - flex;                        // lowest line, at |Y - c| = sad_yin
+    edge = bot - sad_k*(sad_c - sad_yin);          // at the leaf's edges
+    for (m = [0, 1]) mirror([m, 0]) translate([-sad_c, 0])   // mirror about Y = sad_c
+        polygon([[sad_c + sad_yin - (bot - hi), -hi], [sad_w, -hi], [sad_w, -edge], [sad_c + sad_yin, -bot]]);
+}
+module teeth(flex) {
+    hi = sad_depth(sad_x0, flex) - 10;
+    x0 = sad_x0 - sad_fl/2;
+    intersection() {
+        // Under the leaf's top surface, so nothing pokes through it.
+        translate([0, sad_w + 1, 0]) rotate([90, 0, 0]) linear_extrude(sad_w + 2)
+            polygon(concat([for (i = [0:16]) let(x = x0 - 1 + (sad_fl + 2)*i/16) [x, -(sad_depth(x, flex) - sad_t/2)]],
+                           [[x0 + sad_fl + 1, -200], [x0 - 1, -200]]));
+        // Undersides are ridges along Y, sloping up both ways at the rims'
+        // slope: the rims take the half facing the spool's top, whichever
+        // way round the leaf is.
+        for (sl = [sad_slope, -sad_slope])
+            multmatrix([[1, 0, 0, 0], [0, 1, 0, 0], [sl, 0, 1, -sl*sad_x0], [0, 0, 0, 1]])
+                translate([x0, sad_c, 0]) rotate([90, 0, 90]) linear_extrude(sad_fl) teeth_profile(flex, hi);
+    }
+}
+// The leaf in the box frame: Y from 0 to sad_w, Z = 0 at the lid.
+module saddle(flex = 0) {
+    difference() {
+        translate([0, sad_w, 0]) rotate([90, 0, 0]) linear_extrude(sad_w) leaf_profile(flex);
+        for (sl = sad_slots) translate([sl[0], sad_c - slot_w/2, -60]) cube([sl[1], slot_w, 70]);
+    }
+    teeth(flex);
+}
+// A clip in the box frame (pad up against the lid): pad, a 2 mm web down to a
+// bearing flange whose 45-degree gussets widen it to 10 mm, then the stem
+// and the T-head, which flares across Y at 45 degrees. All of it prints
+// pad-down without support.
+module clip(stem_x) {
+    pad = [stem_x - clip_d, stem_x + clip_d];
+    y0 = sad_c - stem[1]/2;
+    j = sad_junction;
+    l = pad[1] - pad[0];
+    translate([pad[0], sad_c - clip_w/2, -sad_tape - clip_p]) cube([l, clip_w, clip_p]);
+    translate([pad[0], sad_c - 1, -clip_post]) cube([l, 2, clip_post - sad_tape - clip_p + eps]);
+    hull() {
+        translate([pad[0], sad_c - 5, -clip_post]) cube([l, 10, 1.6]);
+        translate([pad[0], sad_c - 1, -clip_post + 1.6 + 4]) cube([l, 2, eps]);
+    }
+    translate([stem_x - stem[0]/2, y0, -j]) cube([stem[0], stem[1], j - clip_post + eps]);
+    hull() {
+        translate([stem_x - stem[0]/2, y0, -j]) cube([stem[0], stem[1], eps]);
+        translate([stem_x - stem[0]/2, sad_c - head_l/2, -j - (head_l - stem[1])/2]) cube([stem[0], head_l, eps]);
+    }
+    translate([stem_x - stem[0]/2, sad_c - head_l/2, -j - (head_l - stem[1])/2 - 0.8])
+        cube([stem[0], head_l, 0.8 + eps]);
+}
+module clips(flex) {
+    for (x = clip_xs(flex)) clip(x);
+}
+
 module preview() {
-    box_h = 230;
-    opening_x = Box_inner_length/2 - 43.5;   // opening centre, from published models
+    box_h = Box_inner_height;
     // Box interior (ghost), centred, floor at Z = 0, X along the length.
     %difference() {
         translate([-Box_inner_length/2 - 2, -Box_inner_width/2 - 2, -2])
@@ -631,7 +839,12 @@ module preview() {
     }
     // Spool (ghost), held against the near (+X) end wall by the pod.
     %translate([Box_inner_length/2 - spool_r, 0, spool_r]) rotate([90, 0, 0])
-        cylinder(r = spool_r, h = 65, center = true);
+        cylinder(r = spool_r, h = Spool_width, center = true);
+    // Saddle on the spool's rims, flexed by the closed lid.
+    color("teal") translate([0, -sad_w/2, box_h]) {
+        saddle(saddle_flex(spool_r, Spool_width));
+        clips(saddle_flex(spool_r, Spool_width));
+    }
     // Plug, flipped face up, top flush with the lid.
     translate([opening_x, 0, box_h]) mirror([0, 0, 1]) plug();
     // Pod at the far end, upright, its port's open end toward the -Y wall,
@@ -657,6 +870,10 @@ assert(Spool_min_diameter <= Spool_diameter && Spool_diameter <= Spool_max_diame
        "Spool_diameter must lie between Spool_min_diameter and Spool_max_diameter");
 assert(pod_len >= nose_c - nose_lo && rib_lean <= 45 && nose_c - nose_h - nose_d - spring_travel >= chamber_d + 0.5,
        "No room for the spring and shoe in front of the chamber: check the spool sizes and Box_inner_length");
+assert(Spool_min_width <= Spool_width && Spool_width <= Spool_max_width,
+       "Spool_width must lie between Spool_min_width and Spool_max_width");
+assert(sad_a > 20 && clip_post >= sad_tape + clip_p + 5 && Spool_max_width/2 <= sad_w/2 - 2,
+       "No room for the spool saddle: check Box_inner_height, Box_inner_length, the spool sizes and Plug_diameter");
 assert(dv_len >= 2*Pod_wall_gap + 3,
        "Pod_wall_gap too large: the box's side play could slide the spring part off its dovetail");
 
@@ -664,6 +881,11 @@ if (Output == "Hygrometer plug")   plug();
 // The chamber prints upside down (top on the bed); the spring and shoe upright.
 else if (Output == "Desiccant pod") translate([0, pod_width, pod_h]) rotate([180, 0, 0]) pod_upright() chamber();
 else if (Output == "Pod spring")    translate([-chamber_d, 0, 0]) pod_upright() { spring(); shoe(); }
+// The saddle prints on its side (its width up), so the leaf bends along the layers.
+else if (Output == "Spool saddle")  translate([-sad_xa + 1, 0, 0]) rotate([90, 0, 0]) saddle(0);
+// The two clips (the same part) print pad-down, side by side.
+else if (Output == "Saddle clips")  mirror([0, 0, 1]) translate([0, 0, sad_tape])
+    for (i = [0, 1]) translate([clip_d, -sad_c + clip_w/2 + i*(clip_w + 5), 0]) clip(0);
 else if (Output == "Sliding lid")   sliding_lid();
 else if (Output == "Fit ring")      plug(height = min(4, Plug_height)) ;
 else if (Output == "Preview")       preview();

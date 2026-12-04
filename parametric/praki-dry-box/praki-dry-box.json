@@ -11,7 +11,11 @@
             "Spool_diameter": "200",
             "Spool_min_diameter": "196",
             "Spool_max_diameter": "205",
-            "Desiccant_ml": "30"
+            "Desiccant_ml": "30",
+            "Box_inner_height": "230",
+            "Spool_min_width": "60",
+            "Spool_max_width": "70",
+            "Spool_width": "65"
         },
         "PRAKI 4L, rectangular mini LCD 48x28.6": {
             "Plug_diameter": "56.5",
@@ -23,7 +27,11 @@
             "Spool_diameter": "200",
             "Spool_min_diameter": "196",
             "Spool_max_diameter": "205",
-            "Desiccant_ml": "30"
+            "Desiccant_ml": "30",
+            "Box_inner_height": "230",
+            "Spool_min_width": "60",
+            "Spool_max_width": "70",
+            "Spool_width": "65"
         },
         "PRAKI 4L, Bambu Lab rectangular": {
             "Plug_diameter": "56.5",
@@ -35,7 +43,11 @@
             "Spool_diameter": "200",
             "Spool_min_diameter": "196",
             "Spool_max_diameter": "205",
-            "Desiccant_ml": "30"
+            "Desiccant_ml": "30",
+            "Box_inner_height": "230",
+            "Spool_min_width": "60",
+            "Spool_max_width": "70",
+            "Spool_width": "65"
         }
     }
 }
