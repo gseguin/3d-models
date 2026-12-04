@@ -1,0 +1,41 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "PRAKI 4L, LemonBest round 45": {
+            "Plug_diameter": "56.5",
+            "Plug_height": "12",
+            "Hygrometer": "Round mini 45 (LemonBest B0DZ6L65Y9)",
+            "Hygrometer_clearance": "0.1",
+            "Box_inner_length": "218",
+            "Box_inner_width": "86",
+            "Spool_diameter": "200",
+            "Spool_min_diameter": "196",
+            "Spool_max_diameter": "205",
+            "Desiccant_ml": "30"
+        },
+        "PRAKI 4L, rectangular mini LCD 48x28.6": {
+            "Plug_diameter": "56.5",
+            "Plug_height": "12",
+            "Hygrometer": "Rectangular mini LCD 48x28.6",
+            "Hygrometer_clearance": "0.1",
+            "Box_inner_length": "218",
+            "Box_inner_width": "86",
+            "Spool_diameter": "200",
+            "Spool_min_diameter": "196",
+            "Spool_max_diameter": "205",
+            "Desiccant_ml": "30"
+        },
+        "PRAKI 4L, Bambu Lab rectangular": {
+            "Plug_diameter": "56.5",
+            "Plug_height": "12",
+            "Hygrometer": "Bambu Lab rectangular embedded",
+            "Hygrometer_clearance": "0.1",
+            "Box_inner_length": "218",
+            "Box_inner_width": "86",
+            "Spool_diameter": "200",
+            "Spool_min_diameter": "196",
+            "Spool_max_diameter": "205",
+            "Desiccant_ml": "30"
+        }
+    }
+}
