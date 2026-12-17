@@ -1,0 +1,26 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Estimated box, Full board": {
+            "Body_clearance": "1",
+            "Body_width": "84",
+            "Box_height": "245",
+            "Cells_per_box": "4",
+            "Lid_clearance": "0.75",
+            "Lid_depth": "230",
+            "Lid_width": "92"
+        },
+        "PRAKI": {
+            "Body_clearance": "1",
+            "Body_width": "92",
+            "Box_height": "342",
+            "Cells_per_box": "4",
+            "Lid_clearance": "0.75",
+            "Lid_depth": "240",
+            "Lid_height": "26",
+            "Lid_width": "111",
+            "Output": "Preview",
+            "Rail_tilt": "4"
+        }
+    }
+}
