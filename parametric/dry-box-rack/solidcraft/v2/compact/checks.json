@@ -1,0 +1,2034 @@
+[
+  {
+    "name": "Flap rack V2"
+  },
+  {
+    "display_value": 84.0,
+    "name": "Body_width",
+    "unit": "mm",
+    "value": 84.0
+  },
+  {
+    "display_value": 92.0,
+    "name": "Lid_width",
+    "unit": "mm",
+    "value": 92.0
+  },
+  {
+    "display_value": 230.0,
+    "name": "Lid_depth",
+    "unit": "mm",
+    "value": 230.0
+  },
+  {
+    "display_value": 245.0,
+    "name": "Box_height",
+    "unit": "mm",
+    "value": 245.0
+  },
+  {
+    "display_value": 22.0,
+    "name": "Lid_height",
+    "unit": "mm",
+    "value": 22.0
+  },
+  {
+    "display_value": 25.0,
+    "name": "Rail_past_cg",
+    "unit": "mm",
+    "value": 25.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "Rail_tilt",
+    "unit": "deg",
+    "value": 4.0
+  },
+  {
+    "display_value": 1.0,
+    "name": "Body_clearance",
+    "unit": "mm",
+    "value": 1.0
+  },
+  {
+    "display_value": 0.75,
+    "name": "Lid_clearance",
+    "unit": "mm",
+    "value": 0.75
+  },
+  {
+    "display_value": 28.0,
+    "name": "grid",
+    "unit": "mm",
+    "value": 28.0
+  },
+  {
+    "display_value": 7.65,
+    "name": "mc_mouth",
+    "unit": "mm",
+    "value": 7.65
+  },
+  {
+    "display_value": 0.437868,
+    "name": "mc_mouth_d",
+    "unit": "mm",
+    "value": 0.437868
+  },
+  {
+    "display_value": 10.15,
+    "name": "mc_inner",
+    "unit": "mm",
+    "value": 10.15
+  },
+  {
+    "display_value": 2.937868,
+    "name": "mc_inner_d",
+    "unit": "mm",
+    "value": 2.937868
+  },
+  {
+    "display_value": 4.15,
+    "name": "mc_depth",
+    "unit": "mm",
+    "value": 4.15
+  },
+  {
+    "display_value": 11.0,
+    "name": "mc_open_back",
+    "unit": "mm",
+    "value": 11.0
+  },
+  {
+    "display_value": 10.15,
+    "name": "mc_open_floor",
+    "unit": "mm",
+    "value": 10.15
+  },
+  {
+    "display_value": 6.4,
+    "name": "mc_back_t",
+    "unit": "mm",
+    "value": 6.4
+  },
+  {
+    "display_value": 28.0,
+    "name": "mc_back_w",
+    "unit": "mm",
+    "value": 28.0
+  },
+  {
+    "display_value": 14.0,
+    "name": "mc_drop",
+    "unit": "mm",
+    "value": 14.0
+  },
+  {
+    "display_value": 0.758557,
+    "name": "det_c",
+    "unit": "mm",
+    "value": 0.758557
+  },
+  {
+    "display_value": 3.54791,
+    "name": "det_neck_z",
+    "unit": "mm",
+    "value": 3.54791
+  },
+  {
+    "display_value": 9.759201,
+    "name": "det_neck",
+    "unit": "mm",
+    "value": 9.759201
+  },
+  {
+    "display_value": 8.758557,
+    "name": "det_end",
+    "unit": "mm",
+    "value": 8.758557
+  },
+  {
+    "display_value": 9.54999927072,
+    "name": "det_top_w",
+    "unit": "mm",
+    "value": 9.54999927072
+  },
+  {
+    "display_value": 6.4,
+    "name": "plate_t",
+    "unit": "mm",
+    "value": 6.4
+  },
+  {
+    "display_value": 17.0,
+    "name": "rail_h",
+    "unit": "mm",
+    "value": 17.0
+  },
+  {
+    "display_value": 2.6,
+    "name": "flange_t",
+    "unit": "mm",
+    "value": 2.6
+  },
+  {
+    "display_value": 2.2,
+    "name": "web_t",
+    "unit": "mm",
+    "value": 2.2
+  },
+  {
+    "display_value": 10.0,
+    "name": "ridge_h",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 1.3,
+    "name": "ridge_wall",
+    "unit": "mm",
+    "value": 1.3
+  },
+  {
+    "display_value": 11.2,
+    "name": "strut_t",
+    "unit": "mm",
+    "value": 11.2
+  },
+  {
+    "display_value": 10.4,
+    "name": "strut_w",
+    "unit": "mm",
+    "value": 10.4
+  },
+  {
+    "display_value": 3.0,
+    "name": "strut_tip",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "plate_r",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 1.0,
+    "name": "step_r",
+    "unit": "mm",
+    "value": 1.0
+  },
+  {
+    "display_value": 0.4,
+    "name": "back_ch",
+    "unit": "mm",
+    "value": 0.4
+  },
+  {
+    "display_value": 1.0,
+    "name": "front_ch",
+    "unit": "mm",
+    "value": 1.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "web_fillet",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 1.2,
+    "name": "ridge_r",
+    "unit": "mm",
+    "value": 1.2
+  },
+  {
+    "display_value": 1.0,
+    "name": "strut_r",
+    "unit": "mm",
+    "value": 1.0
+  },
+  {
+    "display_value": 6.0,
+    "name": "strut_gusset",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "strut_gusset_l",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 1.0,
+    "name": "relief",
+    "unit": "mm",
+    "value": 1.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "min_ridge",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "Cells_per_box",
+    "unit": "",
+    "value": 4.0
+  },
+  {
+    "display_value": 112.0,
+    "name": "pitch",
+    "unit": "mm",
+    "value": 112.0
+  },
+  {
+    "display_value": 26.0,
+    "name": "rail_w",
+    "unit": "mm",
+    "value": 26.0
+  },
+  {
+    "display_value": 18.5,
+    "name": "ridge_w",
+    "unit": "mm",
+    "value": 18.5
+  },
+  {
+    "display_value": 16.0,
+    "name": "top_w",
+    "unit": "mm",
+    "value": 16.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "rail_back",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 0.5,
+    "name": "rail_bury",
+    "unit": "mm",
+    "value": 0.5
+  },
+  {
+    "display_value": 8.43838986276,
+    "name": "box_x0",
+    "unit": "mm",
+    "value": 8.43838986276
+  },
+  {
+    "display_value": 130.163815839,
+    "name": "box_cg",
+    "unit": "mm",
+    "value": 130.163815839
+  },
+  {
+    "display_value": 155.527081915,
+    "name": "rail_l",
+    "unit": "mm",
+    "value": 155.527081915
+  },
+  {
+    "display_value": 14.0,
+    "name": "peg_z",
+    "unit": "mm",
+    "value": 14.0
+  },
+  {
+    "display_value": -70.0,
+    "name": "peg_lo",
+    "unit": "mm",
+    "value": -70.0
+  },
+  {
+    "display_value": 0.0,
+    "name": "open_z",
+    "unit": "mm",
+    "value": 0.0
+  },
+  {
+    "display_value": -84.0,
+    "name": "open_lo",
+    "unit": "mm",
+    "value": -84.0
+  },
+  {
+    "display_value": 28.0,
+    "name": "plate_top",
+    "unit": "mm",
+    "value": 28.0
+  },
+  {
+    "display_value": -14.0,
+    "name": "mc_block_bot",
+    "unit": "mm",
+    "value": -14.0
+  },
+  {
+    "display_value": -112.0,
+    "name": "plate_bot",
+    "unit": "mm",
+    "value": -112.0
+  },
+  {
+    "display_value": -76.6,
+    "name": "strut_root",
+    "unit": "mm",
+    "value": -76.6
+  },
+  {
+    "display_value": 5.2,
+    "name": "end_rail",
+    "unit": "mm",
+    "value": 5.2
+  },
+  {
+    "display_value": 5.2,
+    "name": "end_wall_y",
+    "unit": "mm",
+    "value": 5.2
+  },
+  {
+    "display_value": 14.0,
+    "name": "end_plate",
+    "unit": "mm",
+    "value": 14.0
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Shoulders",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Middle"
+    ],
+    "feature": 2,
+    "ms": 4.2910140000000006,
+    "name": "Spine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 3,
+    "ms": 15.013525999999999,
+    "name": "Soft corners",
+    "picks": [
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l1|F2:side:l8",
+        "index": 12,
+        "pick": [
+          3.0,
+          -14.0,
+          -112.0
+        ]
+      },
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l1|F2:side:l2",
+        "index": 14,
+        "pick": [
+          3.0,
+          14.0,
+          -112.0
+        ]
+      },
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l5|F2:side:l6",
+        "index": 22,
+        "pick": [
+          3.0,
+          -16.0,
+          28.0
+        ]
+      },
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l4|F2:side:l5",
+        "index": 20,
+        "pick": [
+          3.0,
+          16.0,
+          28.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 4,
+    "ms": 40.141920999999996,
+    "name": "Shoulder blends",
+    "picks": [
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l6|F2:side:l7",
+        "index": 12,
+        "pick": [
+          3.0,
+          -16.0,
+          -14.0
+        ]
+      },
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l3|F2:side:l4",
+        "index": 24,
+        "pick": [
+          3.0,
+          16.0,
+          -14.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 41.262568,
+    "name": "Bed relief",
+    "picks": [
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l1|F2:start",
+        "index": 5,
+        "pick": [
+          0.0,
+          0.0,
+          -112.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 6,
+    "ms": 48.701617000000006,
+    "name": "Face bevel",
+    "picks": [
+      {
+        "body": "Middle",
+        "distance": 0.0,
+        "edge": "F2:side:l1|F2:top",
+        "index": 20,
+        "pick": [
+          6.4,
+          0.0,
+          -112.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 7,
+    "ms": 11.680785,
+    "name": "Window",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 16.24473,
+    "name": "Window arc 45",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 18.790144,
+    "name": "Window arc 28",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Flap section",
+    "projected": null,
+    "sketch": 10,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8",
+        "l9",
+        "l10",
+        "l11",
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11",
+        "p12"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8",
+      "l9",
+      "l10",
+      "l11",
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 10
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Rail"
+    ],
+    "feature": 11,
+    "ms": 4.0902,
+    "name": "Flap rail",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 11.738636,
+    "name": "Sweep",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l7|F11:top",
+        "index": 7,
+        "pick": [
+          155.52708191510933,
+          0.0,
+          -17.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 13.219581,
+    "name": "Guide crown",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l1|F11:side:l12",
+        "index": 18,
+        "pick": [
+          70.0,
+          -9.25,
+          10.0
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l1|F11:side:l2",
+        "index": 16,
+        "pick": [
+          70.0,
+          9.25,
+          10.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 14,
+    "ms": 20.822105,
+    "name": "Seat underside",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l10|F11:side:l9",
+        "index": 28,
+        "pick": [
+          70.0,
+          -13.0,
+          -2.6
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l4|F11:side:l5",
+        "index": 41,
+        "pick": [
+          70.0,
+          13.0,
+          -2.6
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 35.072936,
+    "name": "Web blend",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l8|F11:side:l9",
+        "index": 33,
+        "pick": [
+          70.0,
+          -1.1,
+          -2.6
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l5|F11:side:l6",
+        "index": 41,
+        "pick": [
+          70.0,
+          1.1,
+          -2.6
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 129.201963,
+    "name": "Keel",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 1.4210854715202004e-14,
+        "edge": "F11:side:l7|F11:side:l8",
+        "index": 50,
+        "pick": [
+          70.0,
+          -1.1,
+          -17.0
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 1.4210854715202004e-14,
+        "edge": "F11:side:l6|F11:side:l7",
+        "index": 51,
+        "pick": [
+          70.0,
+          1.1,
+          -17.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 132.06161699999998,
+    "name": "Entry",
+    "picks": [
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l1|F11:top",
+        "index": 16,
+        "pick": [
+          155.52708191510933,
+          0.0,
+          10.0
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l11|F11:top",
+        "index": 19,
+        "pick": [
+          155.52708191510933,
+          -11.125,
+          0.0
+        ]
+      },
+      {
+        "body": "Rail",
+        "distance": 0.0,
+        "edge": "F11:side:l3|F11:top",
+        "index": 12,
+        "pick": [
+          155.52708191510933,
+          11.125,
+          0.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 53.043509,
+    "name": "RidgeCavity",
+    "removed_bodies": [],
+    "warning": "the cut leaves a closed cavity inside `Rail` that opens on no face, taking 22799.37 mm³ (extend the tool through the face to open it)"
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 0.341881,
+    "name": "RailTilt",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Rail"
+    ],
+    "changed_bodies": [
+      "Rail"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 60.055592,
+    "name": "RailRootCut",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 55.531045,
+    "name": "RailJoin",
+    "removed_bodies": [
+      "Rail"
+    ],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "StrutSketch",
+    "projected": null,
+    "sketch": 22,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 22
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Strut"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Strut"
+    ],
+    "feature": 23,
+    "ms": 4.547944,
+    "name": "StrutBody",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Strut"
+    ],
+    "changed_bodies": [
+      "Strut"
+    ],
+    "created_bodies": [],
+    "feature": 24,
+    "ms": 36.674243000000004,
+    "name": "StrutEdges",
+    "picks": [
+      {
+        "body": "Strut",
+        "distance": 0.0,
+        "edge": "F23:side:l2|F23:start",
+        "index": 12,
+        "pick": [
+          65.87649895538817,
+          -5.2,
+          -35.525569821165796
+        ]
+      },
+      {
+        "body": "Strut",
+        "distance": 0.0,
+        "edge": "F23:side:l2|F23:top",
+        "index": 2,
+        "pick": [
+          65.87649895538817,
+          5.2,
+          -35.525569821165796
+        ]
+      },
+      {
+        "body": "Strut",
+        "distance": 7.105427357601002e-15,
+        "edge": "F23:side:l5|F23:start",
+        "index": 8,
+        "pick": [
+          76.88458174511828,
+          -5.2,
+          -41.857030635110334
+        ]
+      },
+      {
+        "body": "Strut",
+        "distance": 7.105427357601002e-15,
+        "edge": "F23:side:l5|F23:top",
+        "index": 0,
+        "pick": [
+          76.88458174511828,
+          5.2,
+          -41.857030635110334
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 25,
+    "ms": 40.112373,
+    "name": "StrutJoin",
+    "removed_bodies": [
+      "Strut"
+    ],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "StrutGussetSketch",
+    "projected": null,
+    "sketch": 26,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 2,
+    "sketch": 26
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 27,
+    "ms": 38.874488,
+    "name": "StrutGussets",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 39.025355,
+    "name": "SlotEndMouth",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 29,
+    "ms": 57.266561,
+    "name": "SlotEndFlank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 30,
+    "ms": 55.18202,
+    "name": "SlotEndInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "SlotProfile",
+    "projected": null,
+    "sketch": 31,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 31
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 32,
+    "ms": 50.516375000000004,
+    "name": "SlotRun",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 33,
+    "ms": 61.617712999999995,
+    "name": "SlotEntry",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 34,
+    "ms": 38.261603,
+    "name": "LowSlotEndMouth",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 35,
+    "ms": 64.43141800000001,
+    "name": "LowSlotEndFlank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 36,
+    "ms": 60.669934000000005,
+    "name": "LowSlotEndInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "LowSlotProfile",
+    "projected": null,
+    "sketch": 37,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 37
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 38,
+    "ms": 60.17683,
+    "name": "LowSlotRun",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 39,
+    "ms": 57.79752,
+    "name": "LowSlotEntry",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "DetentSketch",
+    "projected": null,
+    "sketch": 40,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l5",
+      "l6",
+      "l7",
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 2,
+    "sketch": 40
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Detent",
+      "Detent (2)"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Detent",
+      "Detent (2)"
+    ],
+    "feature": 41,
+    "ms": 3.564904,
+    "name": "Detent",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Detent",
+      "Detent (2)"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [],
+    "feature": 42,
+    "ms": 3.6396800000000002,
+    "name": "DetentPocketMouth",
+    "removed_bodies": [],
+    "warning": "the cut removes no material; check that the cylinder overlaps a body"
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Detent",
+      "Detent (2)"
+    ],
+    "changed_bodies": [
+      "Detent",
+      "Detent (2)"
+    ],
+    "created_bodies": [],
+    "feature": 43,
+    "ms": 12.833238999999999,
+    "name": "DetentPocketFlank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Detent",
+      "Detent (2)"
+    ],
+    "changed_bodies": [
+      "Detent",
+      "Detent (2)"
+    ],
+    "created_bodies": [],
+    "feature": 44,
+    "ms": 20.832852,
+    "name": "DetentPocketInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle"
+    ],
+    "changed_bodies": [
+      "Middle"
+    ],
+    "created_bodies": [],
+    "feature": 45,
+    "ms": 154.24267,
+    "name": "DetentJoin",
+    "removed_bodies": [
+      "Detent",
+      "Detent (2)"
+    ],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Middle (2)"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Middle (2)"
+    ],
+    "feature": 46,
+    "ms": 0.5592149999999999,
+    "name": "LeftCopy",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Middle (2)",
+    "name": "Left end"
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end"
+    ],
+    "changed_bodies": [
+      "Left end"
+    ],
+    "created_bodies": [],
+    "feature": 47,
+    "ms": 165.792377,
+    "name": "LeftTrimRail",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end"
+    ],
+    "changed_bodies": [
+      "Left end"
+    ],
+    "created_bodies": [],
+    "feature": 48,
+    "ms": 74.428389,
+    "name": "LeftTrimPlate",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end",
+      "EndWall"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "EndWall"
+    ],
+    "feature": 49,
+    "ms": 1.7963639999999998,
+    "name": "EndWall",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end",
+      "EndWall"
+    ],
+    "changed_bodies": [
+      "EndWall"
+    ],
+    "created_bodies": [],
+    "feature": 50,
+    "ms": 0.06282599999999999,
+    "name": "EndWallTilt",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end"
+    ],
+    "changed_bodies": [
+      "Left end"
+    ],
+    "created_bodies": [],
+    "feature": 51,
+    "ms": 43.208275,
+    "name": "EndWallJoin",
+    "removed_bodies": [
+      "EndWall"
+    ],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end"
+    ],
+    "changed_bodies": [
+      "Left end"
+    ],
+    "created_bodies": [],
+    "feature": 52,
+    "ms": 256.709364,
+    "name": "Outside crown",
+    "picks": [
+      {
+        "body": "Left end",
+        "distance": 0.011589543821189069,
+        "edge": "F11:side:l1@F46.1|F47:+y",
+        "index": 42,
+        "pick": [
+          72.0,
+          -117.2,
+          14.6
+        ]
+      },
+      {
+        "body": "Left end",
+        "distance": 0.019103422905027444,
+        "edge": "F11:side:l9@F46.1|F47:+y",
+        "index": 135,
+        "pick": [
+          72.0,
+          -117.2,
+          2.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end"
+    ],
+    "changed_bodies": [
+      "Left end"
+    ],
+    "created_bodies": [],
+    "feature": 53,
+    "ms": 147.48989,
+    "name": "Outside shoulder",
+    "picks": [
+      {
+        "body": "Left end",
+        "distance": 0.0,
+        "edge": "F2:side:l5@F46.1|F2:side:l8@F46.1",
+        "index": 280,
+        "pick": [
+          3.0,
+          -126.0,
+          28.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Middle",
+      "Left end",
+      "Left end (2)"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Left end (2)"
+    ],
+    "feature": 54,
+    "ms": 508.47474000000005,
+    "name": "RightMirror",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Left end (2)",
+    "name": "Right end"
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 39611.8898233615,
+        "bbox": {
+          "max": [
+            155.8111117002836,
+            16.0,
+            28.0
+          ],
+          "min": [
+            -7.815970093361153e-14,
+            -16.0,
+            -112.0
+          ]
+        },
+        "center_of_mass": [
+          50.829256305990214,
+          -4.0413817323265795e-15,
+          -24.414548796872396
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 326,
+        "face_types": {
+          "cone": 10,
+          "cylinder": 40,
+          "other": 10,
+          "plane": 70
+        },
+        "faces": 130,
+        "kernel": {
+          "edges": 345,
+          "faces": 137,
+          "shells": 2,
+          "vertices": 214
+        },
+        "mass_g": 70.45461708360595,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Middle",
+        "notes": [],
+        "vertices": 202,
+        "volume_mm3": 54615.98223535345
+      },
+      {
+        "area_mm2": 35891.334907573575,
+        "bbox": {
+          "max": [
+            155.8111117002836,
+            -96.0,
+            28.0
+          ],
+          "min": [
+            -7.815970093361153e-14,
+            -126.0,
+            -112.0
+          ]
+        },
+        "center_of_mass": [
+          49.380095795791625,
+          -111.1281905091323,
+          -26.699157125713562
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 307,
+        "face_types": {
+          "cone": 10,
+          "cylinder": 36,
+          "other": 9,
+          "plane": 68
+        },
+        "faces": 123,
+        "kernel": {
+          "edges": 326,
+          "faces": 130,
+          "shells": 2,
+          "vertices": 202
+        },
+        "mass_g": 65.59499626743919,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Left end",
+        "notes": [],
+        "vertices": 190,
+        "volume_mm3": 50848.834315844324
+      },
+      {
+        "area_mm2": 35891.334907248776,
+        "bbox": {
+          "max": [
+            155.8111117002836,
+            126.0,
+            28.0
+          ],
+          "min": [
+            -7.815970093361153e-14,
+            96.0,
+            -112.0
+          ]
+        },
+        "center_of_mass": [
+          49.38009579578966,
+          111.12819050913257,
+          -26.699157125715686
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 307,
+        "face_types": {
+          "cone": 10,
+          "cylinder": 36,
+          "other": 7,
+          "plane": 68,
+          "sphere": 2
+        },
+        "faces": 123,
+        "kernel": {
+          "edges": 326,
+          "faces": 130,
+          "shells": 2,
+          "vertices": 202
+        },
+        "mass_g": 65.59499626743379,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Right end",
+        "notes": [],
+        "vertices": 190,
+        "volume_mm3": 50848.83431584014
+      }
+    ],
+    "body_count": 3,
+    "total": {
+      "area_mm2": 111394.55963818384,
+      "edges": 940,
+      "faces": 376,
+      "mass_g": 201.6446096184789,
+      "open_bodies_skipped": 0,
+      "vertices": 582,
+      "volume_mm3": 156313.6508670379
+    }
+  },
+  {
+    "boolean_ms": 0.0,
+    "budget_exceeded": false,
+    "budget_s": 240.0,
+    "checked": 3,
+    "count": 0,
+    "interferences": [],
+    "ms": 0.242,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 0,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 0,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [],
+    "tessellate_ms": 0.0,
+    "threads": 0,
+    "truncated": false,
+    "unchecked": []
+  }
+]

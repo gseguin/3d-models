@@ -1,0 +1,1667 @@
+{
+ "commands": [
+  {
+   "command": "file.new",
+   "params": {
+    "name": "Flap rack V2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Body_width",
+    "expression": "84 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Lid_width",
+    "expression": "92 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Lid_depth",
+    "expression": "230 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Box_height",
+    "expression": "245 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Lid_height",
+    "expression": "22 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Rail_past_cg",
+    "expression": "25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Rail_tilt",
+    "expression": "4 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Body_clearance",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Lid_clearance",
+    "expression": "0.75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grid",
+    "expression": "28 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_mouth",
+    "expression": "7.65 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_mouth_d",
+    "expression": "0.437868 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_inner",
+    "expression": "10.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_inner_d",
+    "expression": "2.937868 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_depth",
+    "expression": "4.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_open_back",
+    "expression": "11 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_open_floor",
+    "expression": "10.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_back_t",
+    "expression": "6.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_back_w",
+    "expression": "grid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_drop",
+    "expression": "grid / 2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "det_c",
+    "expression": "0.758557 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "det_neck_z",
+    "expression": "3.547910 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "det_neck",
+    "expression": "9.759201 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "det_end",
+    "expression": "8.758557 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "det_top_w",
+    "expression": "det_neck - (mc_inner - det_neck) / (det_end - det_neck_z) * (det_neck_z - det_c)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_t",
+    "expression": "mc_back_t"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rail_h",
+    "expression": "17 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_t",
+    "expression": "2.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "web_t",
+    "expression": "2.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ridge_h",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ridge_wall",
+    "expression": "1.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_t",
+    "expression": "11.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_w",
+    "expression": "10.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_tip",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_r",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "step_r",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "back_ch",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "front_ch",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "web_fillet",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ridge_r",
+    "expression": "1.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_r",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_gusset",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_gusset_l",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "relief",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "min_ridge",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Cells_per_box",
+    "expression": "ceil((Lid_width + 2*Lid_clearance + min_ridge) / grid)",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pitch",
+    "expression": "Cells_per_box * grid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rail_w",
+    "expression": "pitch - Body_width - 2*Body_clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ridge_w",
+    "expression": "pitch - Lid_width - 2*Lid_clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_w",
+    "expression": "max(mc_back_w/2 + 2 mm, rail_w/2 + front_ch)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rail_back",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rail_bury",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "box_x0",
+    "expression": "plate_t + 0.5 mm + Lid_height*tan(Rail_tilt)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "box_cg",
+    "expression": "plate_t + (box_x0 + Lid_depth/2 - plate_t)*cos(Rail_tilt) - (Lid_height - Box_height/2)*sin(Rail_tilt)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rail_l",
+    "expression": "plate_t + (box_cg + Rail_past_cg - plate_t)/cos(Rail_tilt)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "peg_z",
+    "expression": "0.5 * grid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "peg_lo",
+    "expression": "-2.5 * grid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "open_z",
+    "expression": "peg_z - mc_drop"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "open_lo",
+    "expression": "peg_lo - mc_drop"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_top",
+    "expression": "peg_z + grid/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mc_block_bot",
+    "expression": "open_z - mc_open_back - 3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_bot",
+    "expression": "-4 * grid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "strut_root",
+    "expression": "peg_lo - (strut_t + 2 mm)/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_rail",
+    "expression": "strut_w / 2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_wall_y",
+    "expression": "min(end_rail, ridge_w/2)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_plate",
+    "expression": "grid / 2"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "0",
+    "name": "Shoulders"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "-grid/2",
+      "plate_bot"
+     ],
+     [
+      "grid/2",
+      "plate_bot"
+     ],
+     [
+      "grid/2",
+      "mc_block_bot-top_w+grid/2"
+     ],
+     [
+      "top_w",
+      "mc_block_bot"
+     ],
+     [
+      "top_w",
+      "plate_top"
+     ],
+     [
+      "-top_w",
+      "plate_top"
+     ],
+     [
+      "-top_w",
+      "mc_block_bot"
+     ],
+     [
+      "-grid/2",
+      "mc_block_bot-top_w+grid/2"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Spine",
+    "distance": "plate_t",
+    "direction": "positive",
+    "operation": "new",
+    "body_name": "Middle"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Soft corners",
+    "edges": [
+     [
+      3,
+      -14,
+      -112
+     ],
+     [
+      3,
+      14,
+      -112
+     ],
+     [
+      3,
+      -16,
+      28
+     ],
+     [
+      3,
+      16,
+      28
+     ]
+    ],
+    "radius": "plate_r"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Shoulder blends",
+    "edges": [
+     [
+      3,
+      -16,
+      -14
+     ],
+     [
+      3,
+      16,
+      -14
+     ]
+    ],
+    "radius": "step_r"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bed relief",
+    "edges": [
+     [
+      0,
+      0,
+      -112
+     ]
+    ],
+    "distance": "back_ch"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Face bevel",
+    "edges": [
+     [
+      6.4,
+      0,
+      -112
+     ]
+    ],
+    "distance": "front_ch"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Window",
+    "operation": "cut",
+    "corner": [
+     "-1 mm",
+     "-7 mm",
+     "-45 mm"
+    ],
+    "length": "plate_t + 2 mm",
+    "width": "14 mm",
+    "height": "17 mm",
+    "targets": [
+     "Middle"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Window arc 45",
+    "operation": "cut",
+    "base": [
+     "-1 mm",
+     "0",
+     "-45 mm"
+    ],
+    "height": "plate_t+2 mm",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "7 mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Window arc 28",
+    "operation": "cut",
+    "base": [
+     "-1 mm",
+     "0",
+     "-28 mm"
+    ],
+    "height": "plate_t+2 mm",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "7 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "plate_t-rail_back",
+    "name": "Flap section"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "-ridge_w/2",
+      "ridge_h"
+     ],
+     [
+      "ridge_w/2",
+      "ridge_h"
+     ],
+     [
+      "ridge_w/2",
+      "0"
+     ],
+     [
+      "rail_w/2",
+      "0"
+     ],
+     [
+      "rail_w/2",
+      "-flange_t"
+     ],
+     [
+      "web_t/2",
+      "-flange_t"
+     ],
+     [
+      "web_t/2",
+      "-rail_h"
+     ],
+     [
+      "-web_t/2",
+      "-rail_h"
+     ],
+     [
+      "-web_t/2",
+      "-flange_t"
+     ],
+     [
+      "-rail_w/2",
+      "-flange_t"
+     ],
+     [
+      "-rail_w/2",
+      "0"
+     ],
+     [
+      "-ridge_w/2",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Flap rail",
+    "distance": "rail_l-plate_t+rail_back",
+    "direction": "positive",
+    "operation": "new",
+    "body_name": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Sweep",
+    "edges": [
+     [
+      155.52708191510933,
+      0,
+      -17
+     ]
+    ],
+    "radius": "8 mm",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Guide crown",
+    "edges": [
+     [
+      70,
+      -9.25,
+      10
+     ],
+     [
+      70,
+      9.25,
+      10
+     ]
+    ],
+    "radius": "ridge_r",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Seat underside",
+    "edges": [
+     [
+      70,
+      -13.0,
+      -2.6
+     ],
+     [
+      70,
+      13.0,
+      -2.6
+     ]
+    ],
+    "radius": "0.8 mm",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Web blend",
+    "edges": [
+     [
+      70,
+      -1.1,
+      -2.6
+     ],
+     [
+      70,
+      1.1,
+      -2.6
+     ]
+    ],
+    "radius": "web_fillet",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Keel",
+    "edges": [
+     [
+      70,
+      -1.1,
+      -17
+     ],
+     [
+      70,
+      1.1,
+      -17
+     ]
+    ],
+    "radius": "0.8 mm",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Entry",
+    "edges": [
+     [
+      155.52708191510933,
+      0,
+      10
+     ],
+     [
+      155.52708191510933,
+      -11.125,
+      0
+     ],
+     [
+      155.52708191510933,
+      11.125,
+      0
+     ]
+    ],
+    "radius": "0.6 mm",
+    "body": "Rail"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "RidgeCavity",
+    "operation": "cut",
+    "corner": [
+     "plate_t",
+     "-(ridge_w/2 - ridge_wall)",
+     "-relief"
+    ],
+    "length": "rail_l - ridge_wall - plate_t",
+    "width": "ridge_w - 2*ridge_wall",
+    "height": "ridge_h - ridge_wall + relief",
+    "targets": [
+     "Rail"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "RailTilt",
+    "bodies": [
+     "Rail"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "angle": "-Rail_tilt",
+    "origin": [
+     "plate_t",
+     "0 mm",
+     "0 mm"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "RailRootCut",
+    "operation": "cut",
+    "corner": [
+     "plate_t - rail_bury - 50 mm",
+     "-300 mm",
+     "-300 mm"
+    ],
+    "length": "50 mm",
+    "width": "600 mm",
+    "height": "600 mm",
+    "targets": [
+     "Rail"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Middle",
+    "tools": [
+     "Rail"
+    ],
+    "operation": "join",
+    "name": "RailJoin"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "-strut_w/2",
+    "name": "StrutSketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "plate_t - 1 mm",
+      "-strut_root"
+     ],
+     [
+      "plate_t - 1 mm",
+      "-strut_root - strut_t - 2 mm"
+     ],
+     [
+      "(plate_t + ((rail_l - 30 mm) - plate_t)*cos(Rail_tilt) - (-rail_h + 1 mm)*sin(Rail_tilt))",
+      "-(((rail_l - 30 mm) - plate_t)*sin(Rail_tilt) + (-rail_h + 1 mm)*cos(Rail_tilt))"
+     ],
+     [
+      "(plate_t + ((rail_l - 8 mm) - plate_t)*cos(Rail_tilt) - (-rail_h + strut_tip)*sin(Rail_tilt))",
+      "-(((rail_l - 8 mm) - plate_t)*sin(Rail_tilt) + (-rail_h + strut_tip)*cos(Rail_tilt))"
+     ],
+     [
+      "(plate_t + ((rail_l - 8 mm) - plate_t)*cos(Rail_tilt) - (-rail_h)*sin(Rail_tilt))",
+      "-(((rail_l - 8 mm) - plate_t)*sin(Rail_tilt) + (-rail_h)*cos(Rail_tilt))"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "StrutBody",
+    "distance": "strut_w",
+    "direction": "positive",
+    "operation": "new",
+    "body_name": "Strut"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "StrutEdges",
+    "edges": [
+     [
+      65.87649895538817,
+      -5.2,
+      -35.525569821165796
+     ],
+     [
+      65.87649895538817,
+      5.2,
+      -35.525569821165796
+     ],
+     [
+      76.88458174511828,
+      -5.2,
+      -41.857030635110334
+     ],
+     [
+      76.88458174511828,
+      5.2,
+      -41.857030635110334
+     ]
+    ],
+    "radius": "strut_r",
+    "body": "Strut"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Middle",
+    "tools": [
+     "Strut"
+    ],
+    "operation": "join",
+    "name": "StrutJoin"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "-(strut_w/2 - strut_r)",
+    "name": "StrutGussetSketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "plate_t",
+      "-(strut_root + ((((rail_l - 8 mm) - plate_t)*sin(Rail_tilt) + (-rail_h)*cos(Rail_tilt)) - strut_root)*((plate_t) - (plate_t - 1 mm))/((plate_t + ((rail_l - 8 mm) - plate_t)*cos(Rail_tilt) - (-rail_h)*sin(Rail_tilt)) - (plate_t - 1 mm)))"
+     ],
+     [
+      "plate_t",
+      "-(strut_root + ((((rail_l - 8 mm) - plate_t)*sin(Rail_tilt) + (-rail_h)*cos(Rail_tilt)) - strut_root)*((plate_t) - (plate_t - 1 mm))/((plate_t + ((rail_l - 8 mm) - plate_t)*cos(Rail_tilt) - (-rail_h)*sin(Rail_tilt)) - (plate_t - 1 mm))) + strut_gusset"
+     ],
+     [
+      "plate_t + strut_gusset_l",
+      "-(strut_root + ((((rail_l - 8 mm) - plate_t)*sin(Rail_tilt) + (-rail_h)*cos(Rail_tilt)) - strut_root)*((plate_t + strut_gusset_l) - (plate_t - 1 mm))/((plate_t + ((rail_l - 8 mm) - plate_t)*cos(Rail_tilt) - (-rail_h)*sin(Rail_tilt)) - (plate_t - 1 mm)))"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "plate_t",
+      "-((strut_root + strut_t + 2 mm) + ((((rail_l - 30 mm) - plate_t)*sin(Rail_tilt) + (-rail_h + 1 mm)*cos(Rail_tilt)) - (strut_root + strut_t + 2 mm))*((plate_t) - (plate_t - 1 mm))/((plate_t + ((rail_l - 30 mm) - plate_t)*cos(Rail_tilt) - (-rail_h + 1 mm)*sin(Rail_tilt)) - (plate_t - 1 mm)))"
+     ],
+     [
+      "plate_t",
+      "-((strut_root + strut_t + 2 mm) + ((((rail_l - 30 mm) - plate_t)*sin(Rail_tilt) + (-rail_h + 1 mm)*cos(Rail_tilt)) - (strut_root + strut_t + 2 mm))*((plate_t) - (plate_t - 1 mm))/((plate_t + ((rail_l - 30 mm) - plate_t)*cos(Rail_tilt) - (-rail_h + 1 mm)*sin(Rail_tilt)) - (plate_t - 1 mm))) - strut_gusset"
+     ],
+     [
+      "plate_t + strut_gusset_l",
+      "-((strut_root + strut_t + 2 mm) + ((((rail_l - 30 mm) - plate_t)*sin(Rail_tilt) + (-rail_h + 1 mm)*cos(Rail_tilt)) - (strut_root + strut_t + 2 mm))*((plate_t + strut_gusset_l) - (plate_t - 1 mm))/((plate_t + ((rail_l - 30 mm) - plate_t)*cos(Rail_tilt) - (-rail_h + 1 mm)*sin(Rail_tilt)) - (plate_t - 1 mm)))"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "StrutGussets",
+    "distance": "strut_w - 2*strut_r",
+    "direction": "positive",
+    "operation": "join",
+    "targets": [
+     "Middle"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "SlotEndMouth",
+    "operation": "cut",
+    "base": [
+     "-1 mm",
+     "0",
+     "peg_z"
+    ],
+    "height": "1 mm + mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_mouth"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "SlotEndFlank",
+    "operation": "cut",
+    "base": [
+     "mc_mouth_d",
+     "0",
+     "peg_z"
+    ],
+    "height": "mc_inner_d - mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_mouth",
+    "top_radius": "mc_inner"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "SlotEndInner",
+    "operation": "cut",
+    "base": [
+     "mc_inner_d",
+     "0",
+     "peg_z"
+    ],
+    "height": "mc_depth - mc_inner_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_inner"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "open_z",
+    "name": "SlotProfile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "-1 mm",
+      "-mc_mouth"
+     ],
+     [
+      "mc_mouth_d",
+      "-mc_mouth"
+     ],
+     [
+      "mc_inner_d",
+      "-mc_inner"
+     ],
+     [
+      "mc_depth",
+      "-mc_inner"
+     ],
+     [
+      "mc_depth",
+      "mc_inner"
+     ],
+     [
+      "mc_inner_d",
+      "mc_inner"
+     ],
+     [
+      "mc_mouth_d",
+      "mc_mouth"
+     ],
+     [
+      "-1 mm",
+      "mc_mouth"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "SlotRun",
+    "distance": "mc_drop",
+    "direction": "positive",
+    "operation": "cut",
+    "targets": [
+     "Middle"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "SlotEntry",
+    "operation": "cut",
+    "base": [
+     "0",
+     "0",
+     "open_z"
+    ],
+    "height": "mc_depth",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_open_back",
+    "top_radius": "mc_open_floor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "LowSlotEndMouth",
+    "operation": "cut",
+    "base": [
+     "-1 mm",
+     "0",
+     "peg_lo"
+    ],
+    "height": "1 mm + mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_mouth"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "LowSlotEndFlank",
+    "operation": "cut",
+    "base": [
+     "mc_mouth_d",
+     "0",
+     "peg_lo"
+    ],
+    "height": "mc_inner_d - mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_mouth",
+    "top_radius": "mc_inner"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "LowSlotEndInner",
+    "operation": "cut",
+    "base": [
+     "mc_inner_d",
+     "0",
+     "peg_lo"
+    ],
+    "height": "mc_depth - mc_inner_d",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_inner"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "open_lo",
+    "name": "LowSlotProfile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "-1 mm",
+      "-mc_mouth"
+     ],
+     [
+      "mc_mouth_d",
+      "-mc_mouth"
+     ],
+     [
+      "mc_inner_d",
+      "-mc_inner"
+     ],
+     [
+      "mc_depth",
+      "-mc_inner"
+     ],
+     [
+      "mc_depth",
+      "mc_inner"
+     ],
+     [
+      "mc_inner_d",
+      "mc_inner"
+     ],
+     [
+      "mc_mouth_d",
+      "mc_mouth"
+     ],
+     [
+      "-1 mm",
+      "mc_mouth"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "LowSlotRun",
+    "distance": "mc_drop",
+    "direction": "positive",
+    "operation": "cut",
+    "targets": [
+     "Middle"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "LowSlotEntry",
+    "operation": "cut",
+    "base": [
+     "0",
+     "0",
+     "open_lo"
+    ],
+    "height": "mc_depth",
+    "axis": "X",
+    "targets": [
+     "Middle"
+    ],
+    "radius": "mc_open_back",
+    "top_radius": "mc_open_floor"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "0",
+    "name": "DetentSketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "det_top_w",
+      "peg_lo - det_c"
+     ],
+     [
+      "(mc_back_w/2 - 1 mm)",
+      "peg_lo - det_c"
+     ],
+     [
+      "(mc_back_w/2 - 1 mm)",
+      "peg_lo - det_end"
+     ],
+     [
+      "mc_inner",
+      "peg_lo - det_end"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      "-det_top_w",
+      "peg_lo - det_c"
+     ],
+     [
+      "-(mc_back_w/2 - 1 mm)",
+      "peg_lo - det_c"
+     ],
+     [
+      "-(mc_back_w/2 - 1 mm)",
+      "peg_lo - det_end"
+     ],
+     [
+      "-mc_inner",
+      "peg_lo - det_end"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Detent",
+    "distance": "mc_depth",
+    "direction": "positive",
+    "operation": "new",
+    "body_name": "Detent"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "DetentPocketMouth",
+    "operation": "cut",
+    "base": [
+     "-1 mm",
+     "0",
+     "peg_lo - det_c"
+    ],
+    "height": "1 mm + mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Detent",
+     "Detent (2)"
+    ],
+    "radius": "mc_mouth"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "DetentPocketFlank",
+    "operation": "cut",
+    "base": [
+     "mc_mouth_d",
+     "0",
+     "peg_lo - det_c"
+    ],
+    "height": "mc_inner_d - mc_mouth_d",
+    "axis": "X",
+    "targets": [
+     "Detent",
+     "Detent (2)"
+    ],
+    "radius": "mc_mouth",
+    "top_radius": "mc_inner"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "DetentPocketInner",
+    "operation": "cut",
+    "base": [
+     "mc_inner_d",
+     "0",
+     "peg_lo - det_c"
+    ],
+    "height": "mc_depth - mc_inner_d",
+    "axis": "X",
+    "targets": [
+     "Detent",
+     "Detent (2)"
+    ],
+    "radius": "mc_inner"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Middle",
+    "tools": [
+     "Detent",
+     "Detent (2)"
+    ],
+    "operation": "join",
+    "name": "DetentJoin"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "LeftCopy",
+    "bodies": [
+     "Middle"
+    ],
+    "dir1": [
+     0,
+     -1,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "pitch"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Middle (2)",
+    "name": "Left end"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "LeftTrimRail",
+    "operation": "cut",
+    "corner": [
+     "plate_t",
+     "-pitch - 300 mm",
+     "-300 mm"
+    ],
+    "length": "400 mm",
+    "width": "300 mm - end_rail",
+    "height": "600 mm",
+    "targets": [
+     "Left end"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "LeftTrimPlate",
+    "operation": "cut",
+    "corner": [
+     "-10 mm",
+     "-pitch - 300 mm",
+     "-300 mm"
+    ],
+    "length": "10 mm + plate_t",
+    "width": "300 mm - end_plate",
+    "height": "600 mm",
+    "targets": [
+     "Left end"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "EndWall",
+    "operation": "new",
+    "corner": [
+     "plate_t - rail_bury",
+     "-pitch - end_wall_y",
+     "-relief - 0.01 mm"
+    ],
+    "length": "rail_l - ridge_wall - plate_t + rail_bury + 0.5 mm",
+    "width": "ridge_wall",
+    "height": "ridge_h - ridge_wall + relief + 0.02 mm",
+    "body_name": "EndWall"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "EndWallTilt",
+    "bodies": [
+     "EndWall"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "angle": "-Rail_tilt",
+    "origin": [
+     "plate_t",
+     "0 mm",
+     "0 mm"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Left end",
+    "tools": [
+     "EndWall"
+    ],
+    "operation": "join",
+    "name": "EndWallJoin"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Outside crown",
+    "edges": [
+     [
+      72,
+      -117.2,
+      14.6
+     ],
+     [
+      72,
+      -117.2,
+      2
+     ]
+    ],
+    "radius": "0.8 mm",
+    "body": "Left end"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Outside shoulder",
+    "edges": [
+     [
+      3,
+      -126,
+      28
+     ]
+    ],
+    "radius": "plate_r",
+    "body": "Left end"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "name": "RightMirror",
+    "bodies": [
+     "Left end"
+    ],
+    "plane": "XZ"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Left end (2)",
+    "name": "Right end"
+   }
+  },
+  {
+   "command": "inspect.measure",
+   "params": {}
+  },
+  {
+   "command": "inspect.interference",
+   "params": {}
+  }
+ ]
+}
