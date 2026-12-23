@@ -19,7 +19,7 @@ openscad -D 'param=value' -o <part>.stl <part>.scad               # override one
 openscad -o /tmp/discard.stl <part>-test.scad                     # tests: exit 0 = pass
 ```
 
-Precedence: `-D` beats the `.json` set, which beats the `.scad` default.
+Precedence in OpenSCAD 2021.01: the `.json` set beats `-D`, which beats the `.scad` default. To override a value a set carries, leave it out of the set or render without `-P`.
 
 ## Commits
 
