@@ -16,3 +16,7 @@
 .DS_Store
 *.swp
 *~
+
+# Tool scratch files
+.playwright-mcp/
+*.sc.bak
