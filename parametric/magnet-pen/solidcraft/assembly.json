@@ -1,0 +1,3178 @@
+{
+"commands": [
+{
+"command": "file.new",
+"params": {
+"name": "magnet-pen"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mag_d",
+"expression": "5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mag_h",
+"expression": "2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pick_d",
+"expression": "3 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pick_h",
+"expression": "2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mag_fit",
+"expression": "0.15 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "stroke",
+"expression": "5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "press",
+"expression": "0 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "over",
+"expression": "0.4 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "spring_gap",
+"expression": "stroke + 1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tip_floor",
+"expression": "0.5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pick_recess",
+"expression": "tip_floor + 0.25 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "bore_r",
+"expression": "5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "slide",
+"expression": "0.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "rack_r",
+"expression": "bore_r - slide"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "fit",
+"expression": "0.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "plate_r",
+"expression": "bore_r - fit"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "wall",
+"expression": "1.5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "grip_r",
+"expression": "bore_r + wall"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "flare_r",
+"expression": "7.75 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "rack_hw",
+"expression": "mag_d/2"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "rack_in",
+"expression": "1.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "arm_in",
+"expression": "1.8 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "gm",
+"expression": "0.6 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "rp",
+"expression": "5 * gm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pitch",
+"expression": "gm * pi"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mesh_gap",
+"expression": "0.1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "rack_tip",
+"expression": "rp + mesh_gap - 0.75*gm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "gear_z",
+"expression": "58 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "gear_hw",
+"expression": "2.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "post_r",
+"expression": "1.1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "gear_bore_r",
+"expression": "post_r + fit"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "near",
+"expression": "3.9 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "far",
+"expression": "3.8 mm + stroke + over"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tip_h",
+"expression": "10 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "spigot_h",
+"expression": "8 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tip_r",
+"expression": "4 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tip_top_r",
+"expression": "7.1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "sleeve_r",
+"expression": "mag_d/2"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "sleeve_bore_r",
+"expression": "1.7 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pick_r",
+"expression": "pick_d/2"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "slot_floor",
+"expression": "8 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "arm_z",
+"expression": "slot_floor + stroke + over"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "sleeve_top",
+"expression": "arm_z + 3.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "in_z",
+"expression": "sleeve_top + 0.4 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "in_arm_top",
+"expression": "in_z + 4 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "relief_top",
+"expression": "in_arm_top + sleeve_top - pick_recess - pick_h + 0.5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "plate_f",
+"expression": "2.7 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "plate_b",
+"expression": "3.9 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "plate_hw",
+"expression": "3.6 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "fin_hw",
+"expression": "0.95 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tongue_hw",
+"expression": "1.6 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "tongue_z",
+"expression": "tip_h + 1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "cup_z",
+"expression": "95 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "cup_r",
+"expression": "mag_d/2 + mag_fit + 0.8 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "cup_top",
+"expression": "cup_z + 1.5 mm + 4*mag_h"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "step_z",
+"expression": "cup_top + spring_gap"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "pocket_z",
+"expression": "step_z + 2*mag_h + 0.1 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "head_z",
+"expression": "pocket_z + 1.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "shroud_z",
+"expression": "cup_z - 2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "shroud_in",
+"expression": "cup_r + slide"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "collar_in",
+"expression": "head_z"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "collar_top",
+"expression": "collar_in + 2.3 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "button_r",
+"expression": "3 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "button_z",
+"expression": "collar_top + stroke + 2.5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "post_flat",
+"expression": "pick_r - 0.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "flat_r",
+"expression": "grip_r + 0.6 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "bed_flat",
+"expression": "2.2 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mark_h",
+"expression": "0.5 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mark_l",
+"expression": "4 mm"
+}
+},
+{
+"command": "parameters.add",
+"params": {
+"name": "mark_w",
+"expression": "1.2 mm"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORArm",
+"operation": "new",
+"corner": [
+"arm_in",
+"-rack_hw",
+"arm_z"
+],
+"length": "(bore_r) - (arm_in)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(relief_top) - (arm_z)",
+"body_name": "Outer rack"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORGuideLow",
+"operation": "join",
+"corner": [
+"rack_in",
+"-rack_hw",
+"relief_top"
+],
+"length": "(bore_r) - (rack_in)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(gear_z - near) - (relief_top)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORStrip",
+"operation": "join",
+"corner": [
+"rack_tip",
+"-rack_hw",
+"gear_z - near"
+],
+"length": "(bore_r) - (rack_tip)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(shroud_z + 1 mm) - (gear_z - near)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORGuideHigh",
+"operation": "join",
+"corner": [
+"rack_in",
+"-rack_hw",
+"gear_z + far"
+],
+"length": "(bore_r) - (rack_in)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(gear_z + far + 5 mm) - (gear_z + far)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORHead",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"shroud_z"
+],
+"radius": "rack_r + 0.5 mm",
+"height": "(head_z) - (shroud_z)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORRound",
+"operation": "intersect",
+"base": [
+"0 mm",
+"0 mm",
+"0 mm"
+],
+"radius": "rack_r",
+"height": "(head_z) - (0 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORShroudBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"gear_z + far + 5 mm"
+],
+"radius": "shroud_in",
+"height": "(step_z) - (gear_z + far + 5 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORShroudMouth",
+"operation": "cut",
+"corner": [
+"-shroud_in",
+"-bore_r - 1 mm",
+"shroud_z"
+],
+"length": "(shroud_in) - (-shroud_in)",
+"width": "(0 mm) - (-bore_r - 1 mm)",
+"height": "(step_z) - (shroud_z)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORPocket",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"step_z - 0.5 mm"
+],
+"radius": "mag_d/2 + mag_fit",
+"height": "(pocket_z) - (step_z - 0.5 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORPocketMouth",
+"operation": "cut",
+"corner": [
+"-mag_d/2 - mag_fit",
+"-bore_r - 1 mm",
+"step_z - 0.5 mm"
+],
+"length": "(mag_d/2 + mag_fit) - (-mag_d/2 - mag_fit)",
+"width": "(0 mm) - (-bore_r - 1 mm)",
+"height": "(pocket_z) - (step_z - 0.5 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORButton",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"head_z - 0.5 mm"
+],
+"radius": "button_r",
+"height": "(button_z) - (head_z - 0.5 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORSleeve",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"0 mm"
+],
+"radius": "sleeve_r",
+"height": "(sleeve_top) - (0 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ORSleeveBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"tip_floor"
+],
+"radius": "sleeve_bore_r",
+"height": "(sleeve_top + 1 mm) - (tip_floor)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.chamfer",
+"params": {
+"name": "ORButtonChamfer",
+"edges": [
+[
+3,
+0,
+125.6
+]
+],
+"distance": "0.6 mm",
+"body": "Outer rack"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORPrintFlat",
+"operation": "cut",
+"corner": [
+"-10 mm",
+"-10 mm",
+"shroud_z - 1 mm"
+],
+"length": "(10 mm) - (-10 mm)",
+"width": "(-rack_hw) - (-10 mm)",
+"height": "(button_z + 1 mm) - (shroud_z - 1 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XZ",
+"offset": "-rack_hw - 1 mm",
+"name": "ORSpaceSketch"
+}
+},
+{
+"command": "sketch.line",
+"params": {
+"closed": true,
+"points": [
+[
+"(rp + mesh_gap + -0.9*gm)",
+"-(gear_z + (-1)*pitch + (-1)*(pitch/4 + 0.05 mm - -0.9*gm*0.466308))"
+],
+[
+"(rp + mesh_gap + 1*gm)",
+"-(gear_z + (-1)*pitch + (-1)*(pitch/4 + 0.05 mm - 1*gm*0.466308))"
+],
+[
+"(rp + mesh_gap + 1*gm)",
+"-(gear_z + (-1)*pitch + (1)*(pitch/4 + 0.05 mm - 1*gm*0.466308))"
+],
+[
+"(rp + mesh_gap + -0.9*gm)",
+"-(gear_z + (-1)*pitch + (1)*(pitch/4 + 0.05 mm - -0.9*gm*0.466308))"
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"name": "ORSpace",
+"distance": "2*rack_hw + 2 mm",
+"direction": "positive",
+"operation": "cut",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.pattern.rectangular",
+"params": {
+"name": "ORTeeth",
+"features": [
+"ORSpace"
+],
+"dir1": [
+0,
+0,
+1
+],
+"count1": 6,
+"spacing1": "pitch"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORBedFlat",
+"operation": "cut",
+"corner": [
+"-10 mm",
+"-10 mm",
+"-1 mm"
+],
+"length": "(10 mm) - (-10 mm)",
+"width": "(-bed_flat) - (-10 mm)",
+"height": "(button_z + 1 mm) - (-1 mm)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "ORSleeveWeb",
+"operation": "join",
+"corner": [
+"1 mm",
+"-bed_flat",
+"arm_z"
+],
+"length": "(2 mm) - (1 mm)",
+"width": "(-sleeve_bore_r) - (-bed_flat)",
+"height": "(sleeve_top) - (arm_z)",
+"targets": [
+"Outer rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "IRLow",
+"operation": "new",
+"corner": [
+"-bore_r",
+"-rack_hw",
+"in_z"
+],
+"length": "(-rack_in) - (-bore_r)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(gear_z - far) - (in_z)",
+"body_name": "Inner rack"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "IRStrip",
+"operation": "join",
+"corner": [
+"-bore_r",
+"-rack_hw",
+"gear_z - far"
+],
+"length": "(-rack_tip) - (-bore_r)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(gear_z + near) - (gear_z - far)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "IRGuideHigh",
+"operation": "join",
+"corner": [
+"-bore_r",
+"-rack_hw",
+"gear_z + near"
+],
+"length": "(-rack_in) - (-bore_r)",
+"width": "(rack_hw) - (-rack_hw)",
+"height": "(gear_z + near + 4.1 mm) - (gear_z + near)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "IRArm",
+"operation": "join",
+"corner": [
+"-rack_in - 1 mm",
+"-pick_r",
+"in_z"
+],
+"length": "(0 mm) - (-rack_in - 1 mm)",
+"width": "(pick_r) - (-pick_r)",
+"height": "(in_arm_top) - (in_z)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "IRRound",
+"operation": "intersect",
+"base": [
+"0 mm",
+"0 mm",
+"0 mm"
+],
+"radius": "rack_r",
+"height": "(collar_top) - (0 mm)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "IRPost",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"pick_recess + pick_h"
+],
+"radius": "pick_r",
+"height": "(in_arm_top) - (pick_recess + pick_h)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XZ",
+"offset": "-rack_hw - 1 mm",
+"name": "IRSpaceSketch"
+}
+},
+{
+"command": "sketch.line",
+"params": {
+"closed": true,
+"points": [
+[
+"-(rp + mesh_gap + -0.9*gm)",
+"-(gear_z + (-4)*pitch + (-1)*(pitch/4 + 0.05 mm - -0.9*gm*0.466308))"
+],
+[
+"-(rp + mesh_gap + 1*gm)",
+"-(gear_z + (-4)*pitch + (-1)*(pitch/4 + 0.05 mm - 1*gm*0.466308))"
+],
+[
+"-(rp + mesh_gap + 1*gm)",
+"-(gear_z + (-4)*pitch + (1)*(pitch/4 + 0.05 mm - 1*gm*0.466308))"
+],
+[
+"-(rp + mesh_gap + -0.9*gm)",
+"-(gear_z + (-4)*pitch + (1)*(pitch/4 + 0.05 mm - -0.9*gm*0.466308))"
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"name": "IRSpace",
+"distance": "2*rack_hw + 2 mm",
+"direction": "positive",
+"operation": "cut",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "solid.pattern.rectangular",
+"params": {
+"name": "IRTeeth",
+"features": [
+"IRSpace"
+],
+"dir1": [
+0,
+0,
+1
+],
+"count1": 6,
+"spacing1": "pitch"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "IRBedFlat",
+"operation": "cut",
+"corner": [
+"-bore_r - 1 mm",
+"-bore_r",
+"0 mm"
+],
+"length": "(bore_r) - (-bore_r - 1 mm)",
+"width": "(-post_flat) - (-bore_r)",
+"height": "(gear_z + near + 5 mm) - (0 mm)",
+"targets": [
+"Inner rack"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XZ",
+"offset": "-gear_hw",
+"name": "GearSketch"
+}
+},
+{
+"command": "sketch.line",
+"params": {
+"closed": true,
+"points": [
+[
+2.36525,
+"-gear_z - (-0.40696 mm)"
+],
+[
+2.67955,
+"-gear_z - (-0.46103 mm)"
+],
+[
+2.80375,
+"-gear_z - (-0.45713 mm)"
+],
+[
+2.93107,
+"-gear_z - (-0.43116 mm)"
+],
+[
+3.05982,
+"-gear_z - (-0.38911 mm)"
+],
+[
+3.18899,
+"-gear_z - (-0.33280 mm)"
+],
+[
+3.31773,
+"-gear_z - (-0.26315 mm)"
+],
+[
+3.44526,
+"-gear_z - (-0.18073 mm)"
+],
+[
+3.44526,
+"-gear_z - (0.18073 mm)"
+],
+[
+3.31773,
+"-gear_z - (0.26315 mm)"
+],
+[
+3.18899,
+"-gear_z - (0.33280 mm)"
+],
+[
+3.05982,
+"-gear_z - (0.38911 mm)"
+],
+[
+2.93107,
+"-gear_z - (0.43116 mm)"
+],
+[
+2.80375,
+"-gear_z - (0.45713 mm)"
+],
+[
+2.67955,
+"-gear_z - (0.46103 mm)"
+],
+[
+2.36525,
+"-gear_z - (0.40696 mm)"
+],
+[
+2.15273,
+"-gear_z - (1.06102 mm)"
+],
+[
+2.43879,
+"-gear_z - (1.20202 mm)"
+],
+[
+2.53697,
+"-gear_z - (1.27818 mm)"
+],
+[
+2.62472,
+"-gear_z - (1.37403 mm)"
+],
+[
+2.70416,
+"-gear_z - (1.48372 mm)"
+],
+[
+2.77556,
+"-gear_z - (1.60520 mm)"
+],
+[
+2.83878,
+"-gear_z - (1.73722 mm)"
+],
+[
+2.89351,
+"-gear_z - (1.87886 mm)"
+],
+[
+2.68104,
+"-gear_z - (2.17129 mm)"
+],
+[
+2.52943,
+"-gear_z - (2.16301 mm)"
+],
+[
+2.38433,
+"-gear_z - (2.14368 mm)"
+],
+[
+2.24673,
+"-gear_z - (2.11332 mm)"
+],
+[
+2.11786,
+"-gear_z - (2.07166 mm)"
+],
+[
+1.99959,
+"-gear_z - (2.01783 mm)"
+],
+[
+1.89681,
+"-gear_z - (1.94798 mm)"
+],
+[
+1.67432,
+"-gear_z - (1.71949 mm)"
+],
+[
+1.11794,
+"-gear_z - (2.12373 mm)"
+],
+[
+1.2665,
+"-gear_z - (2.40594 mm)"
+],
+[
+1.30116,
+"-gear_z - (2.52526 mm)"
+],
+[
+1.31581,
+"-gear_z - (2.65438 mm)"
+],
+[
+1.3156,
+"-gear_z - (2.78982 mm)"
+],
+[
+1.30196,
+"-gear_z - (2.93007 mm)"
+],
+[
+1.27551,
+"-gear_z - (3.07404 mm)"
+],
+[
+1.23653,
+"-gear_z - (3.22079 mm)"
+],
+[
+0.89276,
+"-gear_z - (3.33249 mm)"
+],
+[
+0.77497,
+"-gear_z - (3.23667 mm)"
+],
+[
+0.66894,
+"-gear_z - (3.13575 mm)"
+],
+[
+0.57547,
+"-gear_z - (3.03030 mm)"
+],
+[
+0.4957,
+"-gear_z - (2.92085 mm)"
+],
+[
+0.43165,
+"-gear_z - (2.80778 mm)"
+],
+[
+0.38956,
+"-gear_z - (2.69087 mm)"
+],
+[
+0.34386,
+"-gear_z - (2.37524 mm)"
+],
+[
+-0.34386,
+"-gear_z - (2.37524 mm)"
+],
+[
+-0.38956,
+"-gear_z - (2.69087 mm)"
+],
+[
+-0.43165,
+"-gear_z - (2.80778 mm)"
+],
+[
+-0.4957,
+"-gear_z - (2.92085 mm)"
+],
+[
+-0.57547,
+"-gear_z - (3.03030 mm)"
+],
+[
+-0.66894,
+"-gear_z - (3.13575 mm)"
+],
+[
+-0.77497,
+"-gear_z - (3.23667 mm)"
+],
+[
+-0.89276,
+"-gear_z - (3.33249 mm)"
+],
+[
+-1.23653,
+"-gear_z - (3.22079 mm)"
+],
+[
+-1.27551,
+"-gear_z - (3.07404 mm)"
+],
+[
+-1.30196,
+"-gear_z - (2.93007 mm)"
+],
+[
+-1.3156,
+"-gear_z - (2.78982 mm)"
+],
+[
+-1.31581,
+"-gear_z - (2.65438 mm)"
+],
+[
+-1.30116,
+"-gear_z - (2.52526 mm)"
+],
+[
+-1.2665,
+"-gear_z - (2.40594 mm)"
+],
+[
+-1.11794,
+"-gear_z - (2.12373 mm)"
+],
+[
+-1.67432,
+"-gear_z - (1.71949 mm)"
+],
+[
+-1.89681,
+"-gear_z - (1.94798 mm)"
+],
+[
+-1.99959,
+"-gear_z - (2.01783 mm)"
+],
+[
+-2.11786,
+"-gear_z - (2.07166 mm)"
+],
+[
+-2.24673,
+"-gear_z - (2.11332 mm)"
+],
+[
+-2.38433,
+"-gear_z - (2.14368 mm)"
+],
+[
+-2.52943,
+"-gear_z - (2.16301 mm)"
+],
+[
+-2.68104,
+"-gear_z - (2.17129 mm)"
+],
+[
+-2.89351,
+"-gear_z - (1.87886 mm)"
+],
+[
+-2.83878,
+"-gear_z - (1.73722 mm)"
+],
+[
+-2.77556,
+"-gear_z - (1.60520 mm)"
+],
+[
+-2.70416,
+"-gear_z - (1.48372 mm)"
+],
+[
+-2.62472,
+"-gear_z - (1.37403 mm)"
+],
+[
+-2.53697,
+"-gear_z - (1.27818 mm)"
+],
+[
+-2.43879,
+"-gear_z - (1.20202 mm)"
+],
+[
+-2.15273,
+"-gear_z - (1.06102 mm)"
+],
+[
+-2.36525,
+"-gear_z - (0.40696 mm)"
+],
+[
+-2.67955,
+"-gear_z - (0.46103 mm)"
+],
+[
+-2.80375,
+"-gear_z - (0.45713 mm)"
+],
+[
+-2.93107,
+"-gear_z - (0.43116 mm)"
+],
+[
+-3.05982,
+"-gear_z - (0.38911 mm)"
+],
+[
+-3.18899,
+"-gear_z - (0.33280 mm)"
+],
+[
+-3.31773,
+"-gear_z - (0.26315 mm)"
+],
+[
+-3.44526,
+"-gear_z - (0.18073 mm)"
+],
+[
+-3.44526,
+"-gear_z - (-0.18073 mm)"
+],
+[
+-3.31773,
+"-gear_z - (-0.26315 mm)"
+],
+[
+-3.18899,
+"-gear_z - (-0.33280 mm)"
+],
+[
+-3.05982,
+"-gear_z - (-0.38911 mm)"
+],
+[
+-2.93107,
+"-gear_z - (-0.43116 mm)"
+],
+[
+-2.80375,
+"-gear_z - (-0.45713 mm)"
+],
+[
+-2.67955,
+"-gear_z - (-0.46103 mm)"
+],
+[
+-2.36525,
+"-gear_z - (-0.40696 mm)"
+],
+[
+-2.15273,
+"-gear_z - (-1.06102 mm)"
+],
+[
+-2.43879,
+"-gear_z - (-1.20202 mm)"
+],
+[
+-2.53697,
+"-gear_z - (-1.27818 mm)"
+],
+[
+-2.62472,
+"-gear_z - (-1.37403 mm)"
+],
+[
+-2.70416,
+"-gear_z - (-1.48372 mm)"
+],
+[
+-2.77556,
+"-gear_z - (-1.60520 mm)"
+],
+[
+-2.83878,
+"-gear_z - (-1.73722 mm)"
+],
+[
+-2.89351,
+"-gear_z - (-1.87886 mm)"
+],
+[
+-2.68104,
+"-gear_z - (-2.17129 mm)"
+],
+[
+-2.52943,
+"-gear_z - (-2.16301 mm)"
+],
+[
+-2.38433,
+"-gear_z - (-2.14368 mm)"
+],
+[
+-2.24673,
+"-gear_z - (-2.11332 mm)"
+],
+[
+-2.11786,
+"-gear_z - (-2.07166 mm)"
+],
+[
+-1.99959,
+"-gear_z - (-2.01783 mm)"
+],
+[
+-1.89681,
+"-gear_z - (-1.94798 mm)"
+],
+[
+-1.67432,
+"-gear_z - (-1.71949 mm)"
+],
+[
+-1.11794,
+"-gear_z - (-2.12373 mm)"
+],
+[
+-1.2665,
+"-gear_z - (-2.40594 mm)"
+],
+[
+-1.30116,
+"-gear_z - (-2.52526 mm)"
+],
+[
+-1.31581,
+"-gear_z - (-2.65438 mm)"
+],
+[
+-1.3156,
+"-gear_z - (-2.78982 mm)"
+],
+[
+-1.30196,
+"-gear_z - (-2.93007 mm)"
+],
+[
+-1.27551,
+"-gear_z - (-3.07404 mm)"
+],
+[
+-1.23653,
+"-gear_z - (-3.22079 mm)"
+],
+[
+-0.89276,
+"-gear_z - (-3.33249 mm)"
+],
+[
+-0.77497,
+"-gear_z - (-3.23667 mm)"
+],
+[
+-0.66894,
+"-gear_z - (-3.13575 mm)"
+],
+[
+-0.57547,
+"-gear_z - (-3.03030 mm)"
+],
+[
+-0.4957,
+"-gear_z - (-2.92085 mm)"
+],
+[
+-0.43165,
+"-gear_z - (-2.80778 mm)"
+],
+[
+-0.38956,
+"-gear_z - (-2.69087 mm)"
+],
+[
+-0.34386,
+"-gear_z - (-2.37524 mm)"
+],
+[
+0.34386,
+"-gear_z - (-2.37524 mm)"
+],
+[
+0.38956,
+"-gear_z - (-2.69087 mm)"
+],
+[
+0.43165,
+"-gear_z - (-2.80778 mm)"
+],
+[
+0.4957,
+"-gear_z - (-2.92085 mm)"
+],
+[
+0.57547,
+"-gear_z - (-3.03030 mm)"
+],
+[
+0.66894,
+"-gear_z - (-3.13575 mm)"
+],
+[
+0.77497,
+"-gear_z - (-3.23667 mm)"
+],
+[
+0.89276,
+"-gear_z - (-3.33249 mm)"
+],
+[
+1.23653,
+"-gear_z - (-3.22079 mm)"
+],
+[
+1.27551,
+"-gear_z - (-3.07404 mm)"
+],
+[
+1.30196,
+"-gear_z - (-2.93007 mm)"
+],
+[
+1.3156,
+"-gear_z - (-2.78982 mm)"
+],
+[
+1.31581,
+"-gear_z - (-2.65438 mm)"
+],
+[
+1.30116,
+"-gear_z - (-2.52526 mm)"
+],
+[
+1.2665,
+"-gear_z - (-2.40594 mm)"
+],
+[
+1.11794,
+"-gear_z - (-2.12373 mm)"
+],
+[
+1.67432,
+"-gear_z - (-1.71949 mm)"
+],
+[
+1.89681,
+"-gear_z - (-1.94798 mm)"
+],
+[
+1.99959,
+"-gear_z - (-2.01783 mm)"
+],
+[
+2.11786,
+"-gear_z - (-2.07166 mm)"
+],
+[
+2.24673,
+"-gear_z - (-2.11332 mm)"
+],
+[
+2.38433,
+"-gear_z - (-2.14368 mm)"
+],
+[
+2.52943,
+"-gear_z - (-2.16301 mm)"
+],
+[
+2.68104,
+"-gear_z - (-2.17129 mm)"
+],
+[
+2.89351,
+"-gear_z - (-1.87886 mm)"
+],
+[
+2.83878,
+"-gear_z - (-1.73722 mm)"
+],
+[
+2.77556,
+"-gear_z - (-1.60520 mm)"
+],
+[
+2.70416,
+"-gear_z - (-1.48372 mm)"
+],
+[
+2.62472,
+"-gear_z - (-1.37403 mm)"
+],
+[
+2.53697,
+"-gear_z - (-1.27818 mm)"
+],
+[
+2.43879,
+"-gear_z - (-1.20202 mm)"
+],
+[
+2.15273,
+"-gear_z - (-1.06102 mm)"
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"name": "Gear",
+"distance": "2*gear_hw",
+"direction": "positive",
+"operation": "new",
+"body_name": "Gear"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "GearBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"-gear_hw - 1 mm",
+"gear_z"
+],
+"axis": "Y",
+"radius": "gear_bore_r",
+"height": "2*gear_hw + 2 mm",
+"targets": [
+"Gear"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "Plate",
+"operation": "new",
+"corner": [
+"-plate_hw",
+"-plate_b",
+"tip_h + spigot_h + 0.2 mm"
+],
+"length": "(plate_hw) - (-plate_hw)",
+"width": "(-plate_f) - (-plate_b)",
+"height": "(collar_in - 0.3 mm) - (tip_h + spigot_h + 0.2 mm)",
+"body_name": "Base plate"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "PlateRound",
+"operation": "intersect",
+"base": [
+"0 mm",
+"0 mm",
+"0 mm"
+],
+"radius": "plate_r",
+"height": "(collar_top) - (0 mm)",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "Tongue",
+"operation": "join",
+"corner": [
+"-tongue_hw",
+"-plate_b",
+"tongue_z + 0.2 mm"
+],
+"length": "(tongue_hw) - (-tongue_hw)",
+"width": "(-plate_f) - (-plate_b)",
+"height": "(tip_h + spigot_h + 0.7 mm) - (tongue_z + 0.2 mm)",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "YZ",
+"offset": "-fin_hw",
+"name": "FinLowSketch"
+}
+},
+{
+"command": "sketch.line",
+"params": {
+"closed": true,
+"points": [
+[
+"-plate_f - 0.5 mm",
+"in_arm_top + stroke + over + 0.4 mm"
+],
+[
+"rack_hw - 2 mm",
+"in_arm_top + stroke + over + 0.4 mm"
+],
+[
+"rack_hw",
+"in_arm_top + stroke + over + 0.4 mm + 2 mm"
+],
+[
+"rack_hw",
+"gear_z - 3.8 mm - 2 mm"
+],
+[
+"rack_hw - 2 mm",
+"gear_z - 3.8 mm"
+],
+[
+"-plate_f - 0.5 mm",
+"gear_z - 3.8 mm"
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"name": "FinLow",
+"distance": "2*fin_hw",
+"direction": "positive",
+"operation": "join",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "YZ",
+"offset": "-fin_hw",
+"name": "FinHighSketch"
+}
+},
+{
+"command": "sketch.line",
+"params": {
+"closed": true,
+"points": [
+[
+"-plate_f - 0.5 mm",
+"gear_z + 3.8 mm"
+],
+[
+"rack_hw - 2 mm",
+"gear_z + 3.8 mm"
+],
+[
+"rack_hw",
+"gear_z + 3.8 mm + 2 mm"
+],
+[
+"rack_hw",
+"gear_z + far + 5 mm - 2 mm"
+],
+[
+"rack_hw - 2 mm",
+"gear_z + far + 5 mm"
+],
+[
+"-plate_f - 0.5 mm",
+"gear_z + far + 5 mm"
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"name": "FinHigh",
+"distance": "2*fin_hw",
+"direction": "positive",
+"operation": "join",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "PostBoss",
+"operation": "join",
+"base": [
+"0 mm",
+"-plate_f - 0.5 mm",
+"gear_z"
+],
+"axis": "Y",
+"radius": "post_r + 0.9 mm",
+"height": "(-gear_hw - 0.1 mm) + plate_f + 0.5 mm",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Post",
+"operation": "join",
+"base": [
+"0 mm",
+"-plate_f - 0.5 mm",
+"gear_z"
+],
+"axis": "Y",
+"radius": "post_r",
+"height": "(4.4 mm) + plate_f + 0.5 mm",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Cup",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"cup_z"
+],
+"radius": "cup_r",
+"height": "(cup_top) - (cup_z)",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CupBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"cup_z + 1.5 mm"
+],
+"radius": "mag_d/2 + mag_fit",
+"height": "(cup_top + 1 mm) - (cup_z + 1.5 mm)",
+"targets": [
+"Base plate"
+]
+}
+},
+{
+"command": "solid.cone",
+"params": {
+"name": "TipCone",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"0 mm"
+],
+"radius": "tip_r",
+"top_radius": "tip_top_r",
+"height": "(tip_h) - (0 mm)",
+"body_name": "Tip"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Spigot",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h - 0.5 mm"
+],
+"radius": "6 mm",
+"height": "(tip_h + spigot_h) - (tip_h - 0.5 mm)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ReliefTool",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h"
+],
+"radius": "6.9 mm",
+"height": "(tip_h + 1.5 mm) - (tip_h)",
+"body_name": "ReliefTool"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "ReliefCore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h - 1 mm"
+],
+"radius": "5.05 mm",
+"height": "(tip_h + 3 mm) - (tip_h - 1 mm)",
+"targets": [
+"ReliefTool"
+]
+}
+},
+{
+"command": "solid.combine",
+"params": {
+"target": "Tip",
+"tools": [
+"ReliefTool"
+],
+"operation": "cut",
+"name": "Relief"
+}
+},
+{
+"command": "solid.thread",
+"params": {
+"name": "TipThread",
+"faces": [
+{
+"body": "Tip",
+"point": [
+0,
+6,
+15
+]
+}
+],
+"designation": "M12x1.5",
+"modeled": true,
+"clearance": "0.15 mm",
+"tip": "start",
+"from": [
+0,
+6,
+18
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "TipBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"-1 mm"
+],
+"radius": "sleeve_r + fit",
+"height": "(tip_h + spigot_h + 1 mm) - (-1 mm)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "TipSlotDeep",
+"operation": "cut",
+"corner": [
+"0 mm",
+"-rack_hw - 0.2 mm",
+"slot_floor"
+],
+"length": "(bore_r) - (0 mm)",
+"width": "(rack_hw + 0.2 mm) - (-rack_hw - 0.2 mm)",
+"height": "(tip_h + 1 mm) - (slot_floor)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "TipSlotOuter",
+"operation": "cut",
+"corner": [
+"0 mm",
+"-rack_hw - 0.2 mm",
+"tip_h"
+],
+"length": "(8 mm) - (0 mm)",
+"width": "(rack_hw + 0.2 mm) - (-rack_hw - 0.2 mm)",
+"height": "(tip_h + spigot_h + 1 mm) - (tip_h)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "TipSlotInner",
+"operation": "cut",
+"corner": [
+"-8 mm",
+"-rack_hw - 0.2 mm",
+"in_z - 0.6 mm"
+],
+"length": "(0 mm) - (-8 mm)",
+"width": "(rack_hw + 0.2 mm) - (-rack_hw - 0.2 mm)",
+"height": "(tip_h + spigot_h + 1 mm) - (in_z - 0.6 mm)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "TongueSlot",
+"operation": "cut",
+"corner": [
+"-tongue_hw - fit",
+"-plate_b - fit",
+"tongue_z"
+],
+"length": "(tongue_hw + fit) - (-tongue_hw - fit)",
+"width": "(-2 mm) - (-plate_b - fit)",
+"height": "(tip_h + spigot_h + 1 mm) - (tongue_z)",
+"targets": [
+"Tip"
+]
+}
+},
+{
+"command": "solid.cone",
+"params": {
+"name": "CollarplusFlare",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h"
+],
+"radius": "7.2 mm",
+"top_radius": "flare_r",
+"height": "(tip_h + 4 mm) - (tip_h)",
+"body_name": "Collar plus"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusFlareMid",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h + 4 mm"
+],
+"radius": "flare_r",
+"height": "(tip_h + 12 mm) - (tip_h + 4 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.cone",
+"params": {
+"name": "CollarplusFlareTop",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h + 12 mm"
+],
+"radius": "flare_r",
+"top_radius": "grip_r",
+"height": "(tip_h + 19 mm) - (tip_h + 12 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusGrip",
+"operation": "join",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h + 19 mm"
+],
+"radius": "grip_r",
+"height": "(collar_top) - (tip_h + 19 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.chamfer",
+"params": {
+"name": "CollarplusTopChamfer",
+"edges": [
+[
+6.5,
+0,
+118.1
+]
+],
+"distance": "1 mm",
+"body": "Collar plus"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarplusFrontFlat",
+"operation": "cut",
+"corner": [
+"0 mm - flare_r",
+"flat_r",
+"tip_h - 1 mm"
+],
+"length": "(0 mm + flare_r) - (0 mm - flare_r)",
+"width": "(flare_r + 1 mm) - (flat_r)",
+"height": "(tip_h + 20 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarplusBackFlat",
+"operation": "cut",
+"corner": [
+"0 mm - flare_r",
+"-flare_r - 1 mm",
+"tip_h - 1 mm"
+],
+"length": "(0 mm + flare_r) - (0 mm - flare_r)",
+"width": "(-flat_r) - (-flare_r - 1 mm)",
+"height": "(tip_h + 20 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarplusBarH",
+"operation": "new",
+"corner": [
+"0 mm - (mark_l)/2",
+"grip_r - 1 mm",
+"36 mm - (mark_w)/2"
+],
+"length": "mark_l",
+"width": "2 mm",
+"height": "mark_w",
+"body_name": "CollarplusMark"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarplusBarV",
+"operation": "join",
+"corner": [
+"0 mm - (mark_w)/2",
+"grip_r - 1 mm",
+"36 mm - (mark_l)/2"
+],
+"length": "mark_w",
+"width": "2 mm",
+"height": "mark_l",
+"targets": [
+"CollarplusMark"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusMarkRound",
+"operation": "intersect",
+"base": [
+"0 mm",
+"0 mm",
+"20 mm"
+],
+"radius": "grip_r + mark_h",
+"height": "(60 mm) - (20 mm)",
+"targets": [
+"CollarplusMark"
+]
+}
+},
+{
+"command": "solid.pattern.circular",
+"params": {
+"name": "CollarplusMarkRing",
+"bodies": [
+"CollarplusMark"
+],
+"axis": {
+"origin": [
+0,
+0,
+0
+],
+"dir": [
+0,
+0,
+1
+]
+},
+"count": 4
+}
+},
+{
+"command": "solid.pattern.rectangular",
+"params": {
+"name": "CollarplusMarkRows",
+"bodies": [
+"CollarplusMark",
+"CollarplusMark (2)",
+"CollarplusMark (3)",
+"CollarplusMark (4)"
+],
+"dir1": [
+0,
+0,
+1
+],
+"count1": 6,
+"spacing1": "14 mm"
+}
+},
+{
+"command": "solid.combine",
+"params": {
+"target": "Collar plus",
+"tools": [
+"CollarplusMark",
+"CollarplusMark (2)",
+"CollarplusMark (3)",
+"CollarplusMark (4)",
+"CollarplusMark (5)",
+"CollarplusMark (6)",
+"CollarplusMark (7)",
+"CollarplusMark (8)",
+"CollarplusMark (9)",
+"CollarplusMark (2) (2)",
+"CollarplusMark (2) (3)",
+"CollarplusMark (2) (4)",
+"CollarplusMark (2) (5)",
+"CollarplusMark (2) (6)",
+"CollarplusMark (3) (2)",
+"CollarplusMark (3) (3)",
+"CollarplusMark (3) (4)",
+"CollarplusMark (3) (5)",
+"CollarplusMark (3) (6)",
+"CollarplusMark (4) (2)",
+"CollarplusMark (4) (3)",
+"CollarplusMark (4) (4)",
+"CollarplusMark (4) (5)",
+"CollarplusMark (4) (6)"
+],
+"operation": "join",
+"name": "CollarplusMarks"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusBore",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h - 1 mm"
+],
+"radius": "bore_r",
+"height": "(collar_in) - (tip_h - 1 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusThreadHole",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"tip_h - 1 mm"
+],
+"radius": "5.2 mm",
+"height": "(tip_h + spigot_h + 0.6 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarplusButtonHole",
+"operation": "cut",
+"base": [
+"0 mm",
+"0 mm",
+"collar_in - 1 mm"
+],
+"radius": "button_r + 0.2 mm",
+"height": "(collar_top + 1 mm) - (collar_in - 1 mm)",
+"targets": [
+"Collar plus"
+]
+}
+},
+{
+"command": "solid.thread",
+"params": {
+"name": "CollarplusThread",
+"faces": [
+{
+"body": "Collar plus",
+"point": [
+0,
+5.2,
+14
+]
+}
+],
+"designation": "M12x1.5",
+"modeled": true,
+"clearance": "0.15 mm",
+"tip": "start",
+"from": [
+0,
+5.2,
+10
+]
+}
+},
+{
+"command": "solid.cone",
+"params": {
+"name": "CollarminusFlare",
+"operation": "new",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h"
+],
+"radius": "7.2 mm",
+"top_radius": "flare_r",
+"height": "(tip_h + 4 mm) - (tip_h)",
+"body_name": "Collar minus"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusFlareMid",
+"operation": "join",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h + 4 mm"
+],
+"radius": "flare_r",
+"height": "(tip_h + 12 mm) - (tip_h + 4 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.cone",
+"params": {
+"name": "CollarminusFlareTop",
+"operation": "join",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h + 12 mm"
+],
+"radius": "flare_r",
+"top_radius": "grip_r",
+"height": "(tip_h + 19 mm) - (tip_h + 12 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusGrip",
+"operation": "join",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h + 19 mm"
+],
+"radius": "grip_r",
+"height": "(collar_top) - (tip_h + 19 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.chamfer",
+"params": {
+"name": "CollarminusTopChamfer",
+"edges": [
+[
+36.5,
+0,
+118.1
+]
+],
+"distance": "1 mm",
+"body": "Collar minus"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarminusFrontFlat",
+"operation": "cut",
+"corner": [
+"30 mm - flare_r",
+"flat_r",
+"tip_h - 1 mm"
+],
+"length": "(30 mm + flare_r) - (30 mm - flare_r)",
+"width": "(flare_r + 1 mm) - (flat_r)",
+"height": "(tip_h + 20 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarminusBackFlat",
+"operation": "cut",
+"corner": [
+"30 mm - flare_r",
+"-flare_r - 1 mm",
+"tip_h - 1 mm"
+],
+"length": "(30 mm + flare_r) - (30 mm - flare_r)",
+"width": "(-flat_r) - (-flare_r - 1 mm)",
+"height": "(tip_h + 20 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.box",
+"params": {
+"name": "CollarminusBarH",
+"operation": "new",
+"corner": [
+"30 mm - (mark_l)/2",
+"grip_r - 1 mm",
+"36 mm - (mark_w)/2"
+],
+"length": "mark_l",
+"width": "2 mm",
+"height": "mark_w",
+"body_name": "CollarminusMark"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusMarkRound",
+"operation": "intersect",
+"base": [
+"30 mm",
+"0 mm",
+"20 mm"
+],
+"radius": "grip_r + mark_h",
+"height": "(60 mm) - (20 mm)",
+"targets": [
+"CollarminusMark"
+]
+}
+},
+{
+"command": "solid.pattern.circular",
+"params": {
+"name": "CollarminusMarkRing",
+"bodies": [
+"CollarminusMark"
+],
+"axis": {
+"origin": [
+30,
+0,
+0
+],
+"dir": [
+0,
+0,
+1
+]
+},
+"count": 4
+}
+},
+{
+"command": "solid.pattern.rectangular",
+"params": {
+"name": "CollarminusMarkRows",
+"bodies": [
+"CollarminusMark",
+"CollarminusMark (2)",
+"CollarminusMark (3)",
+"CollarminusMark (4)"
+],
+"dir1": [
+0,
+0,
+1
+],
+"count1": 6,
+"spacing1": "14 mm"
+}
+},
+{
+"command": "solid.combine",
+"params": {
+"target": "Collar minus",
+"tools": [
+"CollarminusMark",
+"CollarminusMark (2)",
+"CollarminusMark (3)",
+"CollarminusMark (4)",
+"CollarminusMark (5)",
+"CollarminusMark (6)",
+"CollarminusMark (7)",
+"CollarminusMark (8)",
+"CollarminusMark (9)",
+"CollarminusMark (2) (2)",
+"CollarminusMark (2) (3)",
+"CollarminusMark (2) (4)",
+"CollarminusMark (2) (5)",
+"CollarminusMark (2) (6)",
+"CollarminusMark (3) (2)",
+"CollarminusMark (3) (3)",
+"CollarminusMark (3) (4)",
+"CollarminusMark (3) (5)",
+"CollarminusMark (3) (6)",
+"CollarminusMark (4) (2)",
+"CollarminusMark (4) (3)",
+"CollarminusMark (4) (4)",
+"CollarminusMark (4) (5)",
+"CollarminusMark (4) (6)"
+],
+"operation": "join",
+"name": "CollarminusMarks"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusBore",
+"operation": "cut",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h - 1 mm"
+],
+"radius": "bore_r",
+"height": "(collar_in) - (tip_h - 1 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusThreadHole",
+"operation": "cut",
+"base": [
+"30 mm",
+"0 mm",
+"tip_h - 1 mm"
+],
+"radius": "5.2 mm",
+"height": "(tip_h + spigot_h + 0.6 mm) - (tip_h - 1 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "CollarminusButtonHole",
+"operation": "cut",
+"base": [
+"30 mm",
+"0 mm",
+"collar_in - 1 mm"
+],
+"radius": "button_r + 0.2 mm",
+"height": "(collar_top + 1 mm) - (collar_in - 1 mm)",
+"targets": [
+"Collar minus"
+]
+}
+},
+{
+"command": "solid.thread",
+"params": {
+"name": "CollarminusThread",
+"faces": [
+{
+"body": "Collar minus",
+"point": [
+30,
+5.2,
+14
+]
+}
+],
+"designation": "M12x1.5",
+"modeled": true,
+"clearance": "0.15 mm",
+"tip": "start",
+"from": [
+30,
+5.2,
+10
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Magnetpick-up",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"pick_recess"
+],
+"radius": "pick_r",
+"height": "((pick_recess) + pick_h) - (pick_recess)",
+"body_name": "Magnet pick-up"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Magnetsplate",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"cup_z + 1.5 mm"
+],
+"radius": "mag_d/2",
+"height": "((cup_z + 1.5 mm) + 4*mag_h) - (cup_z + 1.5 mm)",
+"body_name": "Magnets plate"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"name": "Magnetsbutton",
+"operation": "new",
+"base": [
+"0 mm",
+"0 mm",
+"step_z + 0.1 mm"
+],
+"radius": "mag_d/2",
+"height": "((step_z + 0.1 mm) + 2*mag_h) - (step_z + 0.1 mm)",
+"body_name": "Magnets button"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"name": "PressOuter",
+"bodies": [
+"Outer rack",
+"Magnets button"
+],
+"translate": [
+"0 mm",
+"0 mm",
+"-press"
+]
+}
+},
+{
+"command": "solid.move",
+"params": {
+"name": "PressInner",
+"bodies": [
+"Inner rack",
+"Magnet pick-up"
+],
+"translate": [
+"0 mm",
+"0 mm",
+"press"
+]
+}
+},
+{
+"command": "solid.move",
+"params": {
+"name": "PressGear",
+"bodies": [
+"Gear"
+],
+"axis": [
+0,
+1,
+0
+],
+"origin": [
+"0 mm",
+"0 mm",
+"gear_z"
+],
+"angle": "press / rp * (180 deg / pi)"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Outer rack"
+],
+"color": "#2f7fc1"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Inner rack"
+],
+"color": "#e08a2e"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Gear"
+],
+"color": "#d8c23a"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Base plate"
+],
+"color": "#8a9099"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Tip"
+],
+"color": "#3aa06b"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Collar plus"
+],
+"color": "#2b4a6f"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Collar minus"
+],
+"color": "#7a3434"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Magnet pick-up"
+],
+"color": "#d0d4d8"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Magnets plate"
+],
+"color": "#d0d4d8"
+}
+},
+{
+"command": "appearance.assign",
+"params": {
+"bodies": [
+"Magnets button"
+],
+"color": "#d0d4d8"
+}
+},
+{
+"command": "motion.study",
+"params": {
+"name": "Press and release",
+"steps": 40,
+"params": [
+{
+"name": "press",
+"step": 0,
+"value": "stroke * 0.0"
+},
+{
+"name": "press",
+"step": 1,
+"value": "stroke * 0.05"
+},
+{
+"name": "press",
+"step": 2,
+"value": "stroke * 0.1"
+},
+{
+"name": "press",
+"step": 3,
+"value": "stroke * 0.15"
+},
+{
+"name": "press",
+"step": 4,
+"value": "stroke * 0.2"
+},
+{
+"name": "press",
+"step": 5,
+"value": "stroke * 0.25"
+},
+{
+"name": "press",
+"step": 6,
+"value": "stroke * 0.3"
+},
+{
+"name": "press",
+"step": 7,
+"value": "stroke * 0.35"
+},
+{
+"name": "press",
+"step": 8,
+"value": "stroke * 0.4"
+},
+{
+"name": "press",
+"step": 9,
+"value": "stroke * 0.45"
+},
+{
+"name": "press",
+"step": 10,
+"value": "stroke * 0.5"
+},
+{
+"name": "press",
+"step": 11,
+"value": "stroke * 0.55"
+},
+{
+"name": "press",
+"step": 12,
+"value": "stroke * 0.6"
+},
+{
+"name": "press",
+"step": 13,
+"value": "stroke * 0.65"
+},
+{
+"name": "press",
+"step": 14,
+"value": "stroke * 0.7"
+},
+{
+"name": "press",
+"step": 15,
+"value": "stroke * 0.75"
+},
+{
+"name": "press",
+"step": 16,
+"value": "stroke * 0.8"
+},
+{
+"name": "press",
+"step": 17,
+"value": "stroke * 0.85"
+},
+{
+"name": "press",
+"step": 18,
+"value": "stroke * 0.9"
+},
+{
+"name": "press",
+"step": 19,
+"value": "stroke * 0.95"
+},
+{
+"name": "press",
+"step": 20,
+"value": "stroke * 1.0"
+},
+{
+"name": "press",
+"step": 21,
+"value": "stroke * 0.95"
+},
+{
+"name": "press",
+"step": 22,
+"value": "stroke * 0.9"
+},
+{
+"name": "press",
+"step": 23,
+"value": "stroke * 0.85"
+},
+{
+"name": "press",
+"step": 24,
+"value": "stroke * 0.8"
+},
+{
+"name": "press",
+"step": 25,
+"value": "stroke * 0.75"
+},
+{
+"name": "press",
+"step": 26,
+"value": "stroke * 0.7"
+},
+{
+"name": "press",
+"step": 27,
+"value": "stroke * 0.65"
+},
+{
+"name": "press",
+"step": 28,
+"value": "stroke * 0.6"
+},
+{
+"name": "press",
+"step": 29,
+"value": "stroke * 0.55"
+},
+{
+"name": "press",
+"step": 30,
+"value": "stroke * 0.5"
+},
+{
+"name": "press",
+"step": 31,
+"value": "stroke * 0.45"
+},
+{
+"name": "press",
+"step": 32,
+"value": "stroke * 0.4"
+},
+{
+"name": "press",
+"step": 33,
+"value": "stroke * 0.35"
+},
+{
+"name": "press",
+"step": 34,
+"value": "stroke * 0.3"
+},
+{
+"name": "press",
+"step": 35,
+"value": "stroke * 0.25"
+},
+{
+"name": "press",
+"step": 36,
+"value": "stroke * 0.2"
+},
+{
+"name": "press",
+"step": 37,
+"value": "stroke * 0.15"
+},
+{
+"name": "press",
+"step": 38,
+"value": "stroke * 0.1"
+},
+{
+"name": "press",
+"step": 39,
+"value": "stroke * 0.05"
+},
+{
+"name": "press",
+"step": 40,
+"value": "stroke * 0.0"
+}
+]
+}
+}
+]
+}

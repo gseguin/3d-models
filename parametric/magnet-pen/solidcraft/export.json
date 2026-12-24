@@ -1,0 +1,188 @@
+{
+"commands": [
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Outer rack"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "90 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../outer-rack.stl",
+"bodies": [
+"Outer rack"
+],
+"quality": "fine"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Inner rack"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "90 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../inner-rack.stl",
+"bodies": [
+"Inner rack"
+],
+"quality": "fine"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Gear"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "90 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../gear.stl",
+"bodies": [
+"Gear"
+],
+"quality": "fine"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Base plate"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "90 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../base-plate.stl",
+"bodies": [
+"Base plate"
+],
+"quality": "fine"
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../tip.stl",
+"bodies": [
+"Tip"
+],
+"quality": "fine"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Collar plus"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "180 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../collar-plus.stl",
+"bodies": [
+"Collar plus"
+],
+"quality": "fine"
+}
+},
+{
+"command": "solid.move",
+"params": {
+"bodies": [
+"Collar minus"
+],
+"axis": [
+1,
+0,
+0
+],
+"angle": "180 deg",
+"origin": [
+"0 mm",
+"0 mm",
+"0 mm"
+]
+}
+},
+{
+"command": "file.export",
+"params": {
+"path": "/home/ghislain/src/3d-models/parametric/magnet-pen/solidcraft/../collar-minus.stl",
+"bodies": [
+"Collar minus"
+],
+"quality": "fine"
+}
+}
+]
+}
