@@ -21,5 +21,4 @@ solidcraft-cli run export.json --in magnet-pen-v2.sc --quiet                    
   diameter needs a new layout, not a parameter change.
 - Thin by design: rack roots are 0.5 mm at the two edges (1.2 mm mid-width), sleeve and cup walls 0.8 mm.
 
-- The original magnet-pen.sc is a legacy copy. Build and check the v2 file. See magnet-pen.md for the stop,
-  rack bed faces and collar flats. Verify both rack footprints after exporting.
+- See magnet-pen.md for the stop, rack bed faces and collar flats. Verify both rack footprints after exporting.

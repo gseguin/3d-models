@@ -18,7 +18,7 @@ Modelled in SolidCraft from scratch, after the public photos and video of
 The original is a paid design, so keep this version for personal use.
 Dimensions are estimates scaled from the magnets, so parts do not interchange with the original.
 
-**Not printed yet.** Print the gear, racks and tip first and try the fits before the collar.
+**Printed and working** with the 0.4 mm collar gap. Print the gear, racks and tip first and try the fits before the collar.
 
 ## Parts
 
