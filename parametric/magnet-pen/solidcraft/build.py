@@ -14,8 +14,9 @@ P = [  # name, expression, unit (None = mm)
  # motion
  ("stroke","5 mm"),("press","0 mm"),("over","0.4 mm"),("spring_gap","stroke + 1 mm"),("tip_floor","0.5 mm"),("pick_recess","tip_floor + 0.25 mm"),
  # envelope (radii)
- ("bore_r","5 mm"),("slide","0.2 mm"),("rack_r","bore_r - slide"),("fit","0.2 mm"),("plate_r","bore_r - fit"),
- ("wall","1.5 mm"),("grip_r","bore_r + wall"),("flare_r","7.75 mm"),
+ ("rack_r","4.8 mm"),("plate_r","rack_r"),("body_gap","0.4 mm"),("bore_r","rack_r + body_gap"),   # body_gap: elephant foot + bore shrinkage
+ ("slide","0.2 mm"),("fit","0.2 mm"),("button_gap","0.4 mm"),
+ ("wall","1.3 mm"),("grip_r","bore_r + wall"),("flare_r","7.75 mm"),
  ("rack_hw","mag_d/2"),("rack_in","1.2 mm"),("arm_in","1.8 mm"),
  # gear and racks
  ("gm","0.6 mm"),("rp","5 * gm"),("pitch","gm * pi"),("mesh_gap","0.1 mm"),("rack_tip","rp + mesh_gap - 0.75*gm"),
@@ -185,10 +186,11 @@ def collar(body, dx, plus):
     cmd("solid.combine", target=body, tools=ring + [f"{t}Mark ({i})" for i in range(5,10)]
         + [f"{r} ({i})" for r in ring[1:] for i in range(2,7)], operation="join", name=t+"Marks")
     cyl(t+"Bore","cut","bore_r",("tip_h - 1 mm","collar_in"),X,**T)
-    cyl(t+"ThreadHole","cut","5.2 mm",("tip_h - 1 mm","tip_h + spigot_h + 0.6 mm"),X,**T)
-    cyl(t+"ButtonHole","cut","button_r + 0.2 mm",("collar_in - 1 mm","collar_top + 1 mm"),X,**T)
-    cmd("solid.thread", name=t+"Thread", faces=[{"body":body,"point":[dx,5.2,V["tip_h"]+4]}], designation="M12x1.5",
-        modeled=True, clearance="0.15 mm", tip="start", **{"from":[dx,5.2,V["tip_h"]]})
+    # wider than bore_r: on an equal radius the two faces merge and the thread runs up the whole bore
+    cyl(t+"ThreadHole","cut","5.3 mm",("tip_h - 1 mm","tip_h + spigot_h + 0.6 mm"),X,**T)
+    cyl(t+"ButtonHole","cut","button_r + button_gap",("collar_in - 1 mm","collar_top + 1 mm"),X,**T)
+    cmd("solid.thread", name=t+"Thread", faces=[{"body":body,"point":[dx,5.3,V["tip_h"]+4]}], designation="M12x1.5",
+        modeled=True, clearance="0.15 mm", tip="start", **{"from":[dx,5.3,V["tip_h"]]})
 collar("Collar plus", 0, True)
 collar("Collar minus", 30, False)
 

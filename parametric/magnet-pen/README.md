@@ -37,7 +37,8 @@ collar you don't want. The editable model is `solidcraft/magnet-pen-v2.sc`. In S
 never export the assembly for printing. It also carries a motion study, "Press and release": play it to watch
 the mechanism move, or change the `press` parameter by hand (0 to 5 mm).
 
-Fits are set for a 0.4 mm nozzle: 0.2 mm sliding gaps (`fit`, `slide`), 0.15 mm around the magnets (`mag_fit`),
+Fits are set for a 0.4 mm nozzle: 0.4 mm between the mechanism and the collar bore (`body_gap`), 0.4 mm around the
+button (`button_gap`), 0.2 mm sliding gaps elsewhere (`fit`, `slide`), 0.15 mm around the magnets (`mag_fit`),
 0.10 mm radial rack offset (`mesh_gap`). Change them in `solidcraft/build.py`.
 
 One collar per pen: mark the polarity it dispenses. Hardware: 6 magnets 5 x 2 mm, 1 magnet 3 x 2 mm, superglue.

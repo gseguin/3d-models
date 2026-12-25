@@ -72,6 +72,15 @@ v = min(g[frozenset((O,MK))], h[frozenset((O,MK))]); check("H: pick-up magnet cl
 for a, b, lo in ((O,B,.19),(I,B,.19),(O,I,.19),(I,C,.19),(O,N,.19),(I,N,.19),(B,N,.19),(B,C,.19),(O,G,.1),(I,G,.1),(G,B,.09)):
     v = min(g[frozenset((a,b))], h[frozenset((a,b))]); check(f"H: {a} / {b} gap >= {lo}", v >= lo, round(v,3))
 
+# Printed fit: 0.25 mm of elephant foot on a part's bed edges plus a bore 0.1 mm undersize in radius uses 0.35 mm.
+# The nominal gaps above pass without this allowance, so push each part sideways by it against the collar.
+FIT = 0.35
+for body in (O, I, B):
+    for t in ((FIT,0,0), (-FIT,0,0), (0,FIT,0), (0,-FIT,0)):
+        c = clash([move([body],t)], bodies=[body,C]); check(f"P: {body} has {FIT} mm print allowance in the collar, toward {t[:2]}", not c, c)
+
+v = g[frozenset((I,C))]; check("Q: bore is 0.4 clear of the rack, so the thread stops at the coupling", abs(v-.4) < .01, round(v,3))
+
 # Assembly, in order: each part slides in along its path without a collision
 IN = [I, MK]
 for k in (2, 5, 8, 11, 14.3): c = clash([move(IN,(0,0,k))], bodies=[O,*IN,MB]); check(f"I: inner rack slides into the sleeve, {k} up", not c, c)

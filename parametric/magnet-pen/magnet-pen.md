@@ -24,7 +24,17 @@ These thin sections and the rack root edges favor a 0.2 mm nozzle.
 Cut the two flare flats at ±7.10 mm on Y. They clear the raised markings (7.00 mm radius), leave
 the thread untouched and give a 6.21 mm land on the 15.50 mm flare. Preserve both polarity variants.
 
+## Collar fit
+
+The racks and base plate each have a sharp corner at full radius on their bed face, so elephant foot adds straight to
+their radius. 0.25 mm of foot plus a bore 0.1 mm undersize uses 0.35 mm, so `body_gap` is 0.4 mm. The former 0.2 mm
+bound in the collar. The bore grew (5.0 to 5.2 mm radius) and the 13 mm grip did not, leaving a 1.3 mm wall. The racks
+stay at 4.8 mm radius because their roots are already 0.5 mm. The button hole opens on the collar's bed face, so
+`button_gap` is 0.4 mm too. The cost is rack play: pushed fully outward, a rack keeps 0.4 mm of its 0.8 mm tooth overlap.
+
 ## Change impact
+
+- Changes to rack_r, body_gap or bore_r require the print allowance check (P), tooth overlap and grip wall checks.
 
 - Changes to head_z, collar_in or stroke require stop, spring gap, pickup and insertion checks.
 - Changes to post_flat or bed_flat require STL footprint, tooth engagement and sleeve wall checks.
