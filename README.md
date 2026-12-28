@@ -8,6 +8,7 @@ A collection of parametric 3D models for FDM printing, most of them written in O
 | [h2d-pen-adapter](parametric/h2d-pen-adapter/) | Adapters that fit common pens into the Bambu H2D pen holder. |
 | [meross-corner-bracket](parametric/meross-corner-bracket/) | Corner bracket for a Meross device (FreeCAD, not OpenSCAD). |
 | [snapware-lid-holder](parametric/snapware-lid-holder/) | Under-shelf rack that hangs Snapware lids vertically. |
+| [utensil-drawer-bins](parametric/utensil-drawer-bins/) | Gridfinity bins that fill a kitchen utensil drawer (SolidCraft, not OpenSCAD). |
 
 Each model directory has a `README.md` with its options, render commands, and print settings.
 

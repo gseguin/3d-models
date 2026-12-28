@@ -1,0 +1,3861 @@
+{
+ "commands": [
+  {
+   "command": "file.new",
+   "params": {
+    "name": "utensil-drawer-bins"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell",
+    "expression": "42 mm",
+    "comment": "Gridfinity pitch"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "narrow",
+    "expression": "20.75 mm",
+    "comment": "Fractional cell on each side of the baseplate"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gap",
+    "expression": "0.25 mm",
+    "comment": "Bin edge to its cell edge"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_h",
+    "expression": "45 mm",
+    "comment": "Wall height above the drawer floor"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dip_h",
+    "expression": "16 mm",
+    "comment": "Wall height in the hand valley"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "front_h",
+    "expression": "36 mm",
+    "comment": "Front rim height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall",
+    "expression": "1.6 mm",
+    "comment": "Outer wall thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "divider",
+    "expression": "2 mm",
+    "comment": "Divider thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_h",
+    "expression": "4.75 mm",
+    "comment": "Foot height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "deck",
+    "expression": "6.15 mm",
+    "comment": "Tray floor height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "turner_handles",
+    "expression": "30 mm",
+    "comment": "Turner: middle channel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "turner_left_rest",
+    "expression": "14.5 mm",
+    "comment": "Handle rest: blue brush, pie server"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "turner_right_rest",
+    "expression": "14 mm",
+    "comment": "Handle rest: black brush"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "metal_spoon_handles",
+    "expression": "32 mm",
+    "comment": "Metal spoon: middle channel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "metal_spoon_left_rest",
+    "expression": "14 mm",
+    "comment": "Handle rest: green spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "metal_spoon_right_rest",
+    "expression": "17 mm",
+    "comment": "Handle rest: orange spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "everyday_handles",
+    "expression": "38 mm",
+    "comment": "Everyday: middle channel, metal spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "everyday_left_rest",
+    "expression": "9.5 mm",
+    "comment": "Handle rest: light blue spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "everyday_right_rest",
+    "expression": "10 mm",
+    "comment": "Handle rest: purple spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tongs_small_w",
+    "expression": "33.5 mm",
+    "comment": "Tongs: channel for the small tongs"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wood_spoon_handles",
+    "expression": "32 mm",
+    "comment": "Wooden spoon: middle channel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wood_spoon_left_rest",
+    "expression": "7.5 mm",
+    "comment": "Handle rest: red spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wood_spoon_right_rest",
+    "expression": "15.5 mm",
+    "comment": "Handle rest: pale gray spatula"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ladle_spoon_w",
+    "expression": "53 mm",
+    "comment": "Ladle: silicone spoon channel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bowl_r",
+    "expression": "42 mm",
+    "comment": "Ladle: dish radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bowl_x",
+    "expression": "8 mm",
+    "comment": "Ladle: dish centre, from the column's centre"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bowl_y",
+    "expression": "189 mm",
+    "comment": "Ladle: dish centre"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bowl_floor",
+    "expression": "1.8 mm",
+    "comment": "Ladle: lowest point of the dish"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "iny",
+    "expression": "6*cell - gap - wall",
+    "comment": "Half the inside length"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Valley sketch",
+    "plane": "YZ",
+    "offset": "-300 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-270 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "-270 mm",
+      "front_h"
+     ],
+     [
+      "-238 mm",
+      "front_h"
+     ],
+     [
+      "-200 mm",
+      "dip_h"
+     ],
+     [
+      "-62 mm",
+      "dip_h"
+     ],
+     [
+      "-10 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "0 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Valley",
+    "operation": "new",
+    "distance": "600 mm",
+    "direction": "positive",
+    "body_name": "Valley"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Valley blend 2",
+    "body": "Valley",
+    "edges": [
+     [
+      0,
+      -238,
+      36
+     ]
+    ],
+    "radius": "22 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Valley blend 3",
+    "body": "Valley",
+    "edges": [
+     [
+      0,
+      -200,
+      16
+     ]
+    ],
+    "radius": "22 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Valley blend 4",
+    "body": "Valley",
+    "edges": [
+     [
+      0,
+      -62,
+      16
+     ]
+    ],
+    "radius": "30 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday valley sketch",
+    "plane": "YZ",
+    "offset": "-300 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-270 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "-270 mm",
+      "front_h"
+     ],
+     [
+      "-238 mm",
+      "front_h"
+     ],
+     [
+      "-200 mm",
+      "dip_h"
+     ],
+     [
+      "-66 mm",
+      "dip_h"
+     ],
+     [
+      "-44 mm",
+      "30 mm"
+     ],
+     [
+      "-6 mm",
+      "30 mm"
+     ],
+     [
+      "6 mm",
+      "dip_h"
+     ],
+     [
+      "62 mm",
+      "dip_h"
+     ],
+     [
+      "92 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "100 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday valley",
+    "operation": "new",
+    "distance": "600 mm",
+    "direction": "positive",
+    "body_name": "Everyday valley"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 2",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      -238,
+      36
+     ]
+    ],
+    "radius": "22 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 3",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      -200,
+      16
+     ]
+    ],
+    "radius": "22 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 4",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      -66,
+      16
+     ]
+    ],
+    "radius": "14 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 5",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      -44,
+      30
+     ]
+    ],
+    "radius": "10 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 6",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      -6,
+      30
+     ]
+    ],
+    "radius": "4 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 7",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      6,
+      16
+     ]
+    ],
+    "radius": "4 mm"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday valley blend 8",
+    "body": "Everyday valley",
+    "edges": [
+     [
+      0,
+      62,
+      16
+     ]
+    ],
+    "radius": "20 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-(5*cell + narrow/2)) - ((2*cell + narrow) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "(-(5*cell + narrow/2)) + ((2*cell + narrow) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Turner front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-(5*cell + narrow/2)) - (2*((2*cell + narrow)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "(-(5*cell + narrow/2)) + (2*((2*cell + narrow)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-(5*cell + narrow/2)) + ((1)*((turner_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-(5*cell + narrow/2)) + ((1)*((turner_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(-(5*cell + narrow/2)) + ((1)*(((2*cell + narrow)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-(5*cell + narrow/2)) + ((-1)*((turner_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-(5*cell + narrow/2)) + ((-1)*((turner_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(-(5*cell + narrow/2)) + ((-1)*(((2*cell + narrow)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Turner valley",
+    "target": "Turner front",
+    "tools": [
+     "Valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner ramp sketch",
+    "plane": "YZ",
+    "offset": "(-(5*cell + narrow/2)) + (-((2*cell + narrow)/2 - gap - wall))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "24 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "98 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "24 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner ramp",
+    "operation": "cut",
+    "distance": "2*((2*cell + narrow)/2 - gap - wall)",
+    "direction": "positive",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner left handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-(5*cell + narrow/2)) + (-((2*cell + narrow)/2 - gap - wall) - 0.5 mm)"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + turner_left_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + turner_left_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner left handle rest",
+    "operation": "new",
+    "distance": "((2*cell + narrow)/2 - gap - wall) + 0.5 mm - (turner_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Turner left handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Turner left handle rest crown",
+    "body": "Turner left handle rest",
+    "edges": [
+     [
+      -266.4,
+      -229,
+      20.65
+     ],
+     [
+      -266.4,
+      -215,
+      20.65
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Turner left handle rest join",
+    "target": "Turner front",
+    "tools": [
+     "Turner left handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner right handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-(5*cell + narrow/2)) + ((turner_handles/2 + divider - 0.5 mm))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + turner_right_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + turner_right_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner right handle rest",
+    "operation": "new",
+    "distance": "((2*cell + narrow)/2 - gap - wall) + 0.5 mm - (turner_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Turner right handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Turner right handle rest crown",
+    "body": "Turner right handle rest",
+    "edges": [
+     [
+      -198.875,
+      -229,
+      20.15
+     ],
+     [
+      -198.875,
+      -215,
+      20.15
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Turner right handle rest join",
+    "target": "Turner front",
+    "tools": [
+     "Turner right handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + (-cell/2 - (-1)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Turner feet",
+    "features": [
+     "Turner foot flare",
+     "Turner foot post",
+     "Turner foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner narrow foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) - (narrow - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) + (narrow - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner narrow foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner narrow foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) - (narrow - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) + (narrow - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner narrow foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Turner narrow foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) - (narrow - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-(5*cell + narrow/2)) + ((-1)*cell)) + (narrow - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Turner narrow foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Turner front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Turner narrow feet",
+    "features": [
+     "Turner narrow foot flare",
+     "Turner narrow foot post",
+     "Turner narrow foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Turner split",
+    "body": "Turner front",
+    "plane": "XZ",
+    "keep_name_at": [
+     -220.375,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Turner back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Turner middle gap",
+    "operation": "cut",
+    "corner": [
+     "(-(5*cell + narrow/2)) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Turner front",
+     "Turner back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Turner front",
+     "Turner back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-3*cell) - ((2*cell) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "(-3*cell) + ((2*cell) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Metal spoon front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-3*cell) - (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "(-3*cell) + (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-3*cell) + ((1)*((metal_spoon_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-3*cell) + ((1)*((metal_spoon_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(-3*cell) + ((1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-3*cell) + ((-1)*((metal_spoon_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-3*cell) + ((-1)*((metal_spoon_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(-3*cell) + ((-1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Metal spoon valley",
+    "target": "Metal spoon front",
+    "tools": [
+     "Valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon ramp sketch",
+    "plane": "YZ",
+    "offset": "(-3*cell) + (-((2*cell)/2 - gap - wall))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "24 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "98 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "24 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon ramp",
+    "operation": "cut",
+    "distance": "2*((2*cell)/2 - gap - wall)",
+    "direction": "positive",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon left handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-3*cell) + (-((2*cell)/2 - gap - wall) - 0.5 mm)"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + metal_spoon_left_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + metal_spoon_left_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon left handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (metal_spoon_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Metal spoon left handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Metal spoon left handle rest crown",
+    "body": "Metal spoon left handle rest",
+    "edges": [
+     [
+      -161.65,
+      -229,
+      20.15
+     ],
+     [
+      -161.65,
+      -215,
+      20.15
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Metal spoon left handle rest join",
+    "target": "Metal spoon front",
+    "tools": [
+     "Metal spoon left handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon right handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-3*cell) + ((metal_spoon_handles/2 + divider - 0.5 mm))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + metal_spoon_right_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + metal_spoon_right_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon right handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (metal_spoon_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Metal spoon right handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Metal spoon right handle rest crown",
+    "body": "Metal spoon right handle rest",
+    "edges": [
+     [
+      -103.5,
+      -229,
+      23.15
+     ],
+     [
+      -103.5,
+      -215,
+      23.15
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Metal spoon right handle rest join",
+    "target": "Metal spoon front",
+    "tools": [
+     "Metal spoon right handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Metal spoon foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Metal spoon foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Metal spoon front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Metal spoon feet",
+    "features": [
+     "Metal spoon foot flare",
+     "Metal spoon foot post",
+     "Metal spoon foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Metal spoon split",
+    "body": "Metal spoon front",
+    "plane": "XZ",
+    "keep_name_at": [
+     -126,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Metal spoon back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Metal spoon middle gap",
+    "operation": "cut",
+    "corner": [
+     "(-3*cell) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Metal spoon front",
+     "Metal spoon back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Metal spoon front",
+     "Metal spoon back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-cell) - ((2*cell) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "(-cell) + ((2*cell) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Everyday front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(-cell) - (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "(-cell) + (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-cell) + ((1)*((everyday_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-cell) + ((1)*((everyday_handles + divider)/2))",
+      "4 mm"
+     ],
+     [
+      "(-cell) + ((1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "22 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(-cell) + ((-1)*((everyday_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(-cell) + ((-1)*((everyday_handles + divider)/2))",
+      "4 mm"
+     ],
+     [
+      "(-cell) + ((-1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "22 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Everyday valley",
+    "target": "Everyday front",
+    "tools": [
+     "Everyday valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday left handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-cell) + (-((2*cell)/2 - gap - wall) - 0.5 mm)"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + everyday_left_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + everyday_left_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday left handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (everyday_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Everyday left handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday left handle rest crown",
+    "body": "Everyday left handle rest",
+    "edges": [
+     [
+      -77.65,
+      -229,
+      15.65
+     ],
+     [
+      -77.65,
+      -215,
+      15.65
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Everyday left handle rest join",
+    "target": "Everyday front",
+    "tools": [
+     "Everyday left handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday right handle rest sketch",
+    "plane": "YZ",
+    "offset": "(-cell) + ((everyday_handles/2 + divider - 0.5 mm))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + everyday_right_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + everyday_right_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday right handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (everyday_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Everyday right handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Everyday right handle rest crown",
+    "body": "Everyday right handle rest",
+    "edges": [
+     [
+      -16.5,
+      -229,
+      16.15
+     ],
+     [
+      -16.5,
+      -215,
+      16.15
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Everyday right handle rest join",
+    "target": "Everyday front",
+    "tools": [
+     "Everyday right handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Everyday foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((-cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Everyday foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Everyday front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Everyday feet",
+    "features": [
+     "Everyday foot flare",
+     "Everyday foot post",
+     "Everyday foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Everyday split",
+    "body": "Everyday front",
+    "plane": "XZ",
+    "keep_name_at": [
+     -42,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Everyday back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Everyday middle gap",
+    "operation": "cut",
+    "corner": [
+     "(-cell) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Everyday front",
+     "Everyday back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Everyday front",
+     "Everyday back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(cell) - ((2*cell) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "(cell) + ((2*cell) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Tongs front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(cell) - (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "(cell) + (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(cell) + (tongs_small_w - ((2*cell)/2 - gap - wall) + divider/2)",
+      "-iny - wall/2"
+     ],
+     [
+      "(cell) + (tongs_small_w - ((2*cell)/2 - gap - wall) + divider/2)",
+      "14 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(cell) + (-((2*cell)/2 - gap - wall) - 1 mm)",
+      "120 mm"
+     ],
+     [
+      "(cell) + (-8 mm)",
+      "120 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Tongs valley",
+    "target": "Tongs front",
+    "tools": [
+     "Valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Tongs foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Tongs foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Tongs front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Tongs feet",
+    "features": [
+     "Tongs foot flare",
+     "Tongs foot post",
+     "Tongs foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Tongs split",
+    "body": "Tongs front",
+    "plane": "XZ",
+    "keep_name_at": [
+     42,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Tongs back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Tongs middle gap",
+    "operation": "cut",
+    "corner": [
+     "(cell) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Tongs front",
+     "Tongs back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Tongs front",
+     "Tongs back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(3*cell) - ((2*cell) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "(3*cell) + ((2*cell) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Wooden spoon front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(3*cell) - (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "(3*cell) + (2*((2*cell)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(3*cell) + ((1)*((wood_spoon_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(3*cell) + ((1)*((wood_spoon_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(3*cell) + ((1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(3*cell) + ((-1)*((wood_spoon_handles + divider)/2))",
+      "-iny - wall/2"
+     ],
+     [
+      "(3*cell) + ((-1)*((wood_spoon_handles + divider)/2))",
+      "74 mm"
+     ],
+     [
+      "(3*cell) + ((-1)*(((2*cell)/2 - gap - wall) + 1 mm))",
+      "92 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Wooden spoon valley",
+    "target": "Wooden spoon front",
+    "tools": [
+     "Valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon ramp sketch",
+    "plane": "YZ",
+    "offset": "(3*cell) + (-((2*cell)/2 - gap - wall))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "24 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "98 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "24 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon ramp",
+    "operation": "cut",
+    "distance": "2*((2*cell)/2 - gap - wall)",
+    "direction": "positive",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon left handle rest sketch",
+    "plane": "YZ",
+    "offset": "(3*cell) + (-((2*cell)/2 - gap - wall) - 0.5 mm)"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + wood_spoon_left_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + wood_spoon_left_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon left handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (wood_spoon_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Wooden spoon left handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Wooden spoon left handle rest crown",
+    "body": "Wooden spoon left handle rest",
+    "edges": [
+     [
+      90.35,
+      -229,
+      13.65
+     ],
+     [
+      90.35,
+      -215,
+      13.65
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Wooden spoon left handle rest join",
+    "target": "Wooden spoon front",
+    "tools": [
+     "Wooden spoon left handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon right handle rest sketch",
+    "plane": "YZ",
+    "offset": "(3*cell) + ((wood_spoon_handles/2 + divider - 0.5 mm))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-238 mm",
+      "deck - 1 mm"
+     ],
+     [
+      "-229 mm",
+      "deck + wood_spoon_right_rest"
+     ],
+     [
+      "-215 mm",
+      "deck + wood_spoon_right_rest"
+     ],
+     [
+      "-206 mm",
+      "deck - 1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon right handle rest",
+    "operation": "new",
+    "distance": "((2*cell)/2 - gap - wall) + 0.5 mm - (wood_spoon_handles/2 + divider - 0.5 mm)",
+    "direction": "positive",
+    "body_name": "Wooden spoon right handle rest"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Wooden spoon right handle rest crown",
+    "body": "Wooden spoon right handle rest",
+    "edges": [
+     [
+      148.5,
+      -229,
+      21.65
+     ],
+     [
+      148.5,
+      -215,
+      21.65
+     ]
+    ],
+    "radius": "5 mm"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Wooden spoon right handle rest join",
+    "target": "Wooden spoon front",
+    "tools": [
+     "Wooden spoon right handle rest"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Wooden spoon foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "((3*cell) + (-cell/2 - (0)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Wooden spoon foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Wooden spoon front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Wooden spoon feet",
+    "features": [
+     "Wooden spoon foot flare",
+     "Wooden spoon foot post",
+     "Wooden spoon foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Wooden spoon split",
+    "body": "Wooden spoon front",
+    "plane": "XZ",
+    "keep_name_at": [
+     126,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Wooden spoon back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wooden spoon middle gap",
+    "operation": "cut",
+    "corner": [
+     "(3*cell) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Wooden spoon front",
+     "Wooden spoon back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Wooden spoon front",
+     "Wooden spoon back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle block sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((5*cell + narrow/2)) - ((2*cell + narrow) - 2*gap)/2",
+     "(0 mm) - (12*cell - 2*gap)/2"
+    ],
+    "p1": [
+     "((5*cell + narrow/2)) + ((2*cell + narrow) - 2*gap)/2",
+     "(0 mm) + (12*cell - 2*gap)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle block",
+    "operation": "new",
+    "distance": "wall_h - foot_h",
+    "direction": "positive",
+    "body_name": "Ladle front"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle well sketch",
+    "plane": "XY",
+    "offset": "deck"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "((5*cell + narrow/2)) - (2*((2*cell + narrow)/2 - gap - wall))/2",
+     "(0 mm) - (2*iny)/2"
+    ],
+    "p1": [
+     "((5*cell + narrow/2)) + (2*((2*cell + narrow)/2 - gap - wall))/2",
+     "(0 mm) + (2*iny)/2"
+    ],
+    "radius": "2.2 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle well",
+    "operation": "cut",
+    "distance": "wall_h - deck + 1 mm",
+    "direction": "positive",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle divider 1 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "((5*cell + narrow/2)) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + divider/2) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + 9 mm) - (ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + divider/2))*(260 mm - iny - wall/2)/(222 mm))",
+      "-iny - wall/2"
+     ],
+     [
+      "((5*cell + narrow/2)) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + 9 mm))",
+      "-38 mm"
+     ],
+     [
+      "((5*cell + narrow/2)) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + 9 mm))",
+      "34 mm"
+     ],
+     [
+      "((5*cell + narrow/2)) + (-((2*cell + narrow)/2 - gap - wall) - 1 mm)",
+      "52 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle divider 1",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle divider 2 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "((5*cell + narrow/2)) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + 9 mm))",
+      "-37 mm"
+     ],
+     [
+      "((5*cell + narrow/2)) + (((2*cell + narrow)/2 - gap - wall) + 1 mm)",
+      "-37 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle divider 2",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle divider 3 sketch",
+    "plane": "XY",
+    "offset": "deck - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "((5*cell + narrow/2)) + ((ladle_spoon_w - ((2*cell + narrow)/2 - gap - wall) + 9 mm))",
+      "34 mm"
+     ],
+     [
+      "((5*cell + narrow/2)) + (((2*cell + narrow)/2 - gap - wall) + 1 mm)",
+      "34 mm"
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle divider 3",
+    "operation": "join",
+    "distance": "wall_h - deck + 0.5 mm",
+    "direction": "positive",
+    "thin": true,
+    "thickness": "divider",
+    "side": "center",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Ladle valley",
+    "target": "Ladle front",
+    "tools": [
+     "Valley"
+    ],
+    "operation": "cut",
+    "keep_tools": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle ramp sketch",
+    "plane": "YZ",
+    "offset": "((5*cell + narrow/2)) + (-((2*cell + narrow)/2 - gap - wall))"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "24 mm",
+      "wall_h + 0.01 mm"
+     ],
+     [
+      "98 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "dip_h + 6 mm"
+     ],
+     [
+      "112 mm",
+      "wall_h + 20 mm"
+     ],
+     [
+      "24 mm",
+      "wall_h + 20 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle ramp",
+    "operation": "cut",
+    "distance": "2*((2*cell + narrow)/2 - gap - wall)",
+    "direction": "positive",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) - (cell - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) + (cell - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) - (cell - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + (-cell/2 - (1)*narrow/2)) + (cell - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Ladle feet",
+    "features": [
+     "Ladle foot flare",
+     "Ladle foot post",
+     "Ladle foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell",
+    "dir2": [
+     1,
+     0,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle narrow foot flare sketch",
+    "plane": "XY",
+    "offset": "foot_h"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) - (narrow - 0.5 mm)/2",
+     "(-5.5*cell) - (cell - 0.5 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) + (narrow - 0.5 mm)/2",
+     "(-5.5*cell) + (cell - 0.5 mm)/2"
+    ],
+    "radius": "3.75 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle narrow foot flare",
+    "operation": "join",
+    "distance": "2.15 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle narrow foot post sketch",
+    "plane": "XY",
+    "offset": "foot_h - 2.15 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) - (narrow - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) + (narrow - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle narrow foot post",
+    "operation": "join",
+    "distance": "1.8 mm",
+    "direction": "negative",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Ladle narrow foot tip sketch",
+    "plane": "XY",
+    "offset": "foot_h - 3.95 mm"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) - (narrow - 4.8 mm)/2",
+     "(-5.5*cell) - (cell - 4.8 mm)/2"
+    ],
+    "p1": [
+     "(((5*cell + narrow/2)) + ((1)*cell)) + (narrow - 4.8 mm)/2",
+     "(-5.5*cell) + (cell - 4.8 mm)/2"
+    ],
+    "radius": "1.6 mm"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Ladle narrow foot tip",
+    "operation": "join",
+    "distance": "0.8 mm",
+    "direction": "negative",
+    "taper": "-45 deg",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Ladle narrow feet",
+    "features": [
+     "Ladle narrow foot flare",
+     "Ladle narrow foot post",
+     "Ladle narrow foot tip"
+    ],
+    "dir1": [
+     0,
+     1,
+     0
+    ],
+    "count1": 12,
+    "spacing1": "cell"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Ladle dish",
+    "operation": "cut",
+    "center": [
+     "((5*cell + narrow/2)) + (bowl_x)",
+     "bowl_y",
+     "bowl_floor + bowl_r"
+    ],
+    "radius": "bowl_r",
+    "targets": [
+     "Ladle front"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "name": "Ladle split",
+    "body": "Ladle front",
+    "plane": "XZ",
+    "keep_name_at": [
+     220.375,
+     -120,
+     5.8500000000000005
+    ],
+    "body_name": "Ladle back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Ladle middle gap",
+    "operation": "cut",
+    "corner": [
+     "((5*cell + narrow/2)) + (-100 mm)",
+     "-gap",
+     "-1 mm"
+    ],
+    "length": "200 mm",
+    "width": "2*gap",
+    "height": "wall_h + 2 mm",
+    "targets": [
+     "Ladle front",
+     "Ladle back"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Ladle front",
+     "Ladle back"
+    ],
+    "color": "#dfe5e1"
+   }
+  },
+  {
+   "command": "solid.remove",
+   "params": {
+    "name": "Remove cutters",
+    "bodies": [
+     "Valley",
+     "Everyday valley"
+    ]
+   }
+  }
+ ]
+}
